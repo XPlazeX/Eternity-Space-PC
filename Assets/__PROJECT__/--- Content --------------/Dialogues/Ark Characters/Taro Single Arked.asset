@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7437a4faf734d2f40bab8c114b17862e, type: 3}
+  m_Name: Taro Single Arked
+  m_EditorClassIdentifier: Assembly-CSharp::ArkCharacterData
+  id: TaroSinge_arkCharacter
+  localizedName: "\u0422\u0410\u0420\u041E"
+  avatarWavedMaterial: {fileID: 2100000, guid: c0e2c4135628e5c4d81115b98c3d54fa, type: 2}
+  characterColor: {r: 0.9851563, g: 1, b: 0.2980392, a: 1}

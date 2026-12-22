@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - PlayerBarrel
+  - Enemy
+  - Level core
+  - Canvas
+  - Sensor
+  - DeviceCharge
+  - PassiveUI
+  - Barter
+  - ModuleChoice
+  - SceneTransitionScreen
+  - SceneCore
+  - CharacterCore
+  - UICore
+  - Angar
+  - Fog
+  - BG-UCM
+  - BG-DCM
+  - Angar Core Handler
+  - Dust
+  - WeaponCharge
+  - BG-Background
+  - Lab
+  - AudioCore
+  - BG-Station
+  - BetweenScenes
+  - MenuNavigation
+  - WeaponHandler
+  - Sledge
+  - Bus
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Explosions
+  - Inventory
+  - EnemiesOnly
+  - Player
+  - Enemies
+  - Rams
+  - PlayerBullets
+  - PlayerInterception
+  - EnemyBullets
+  - EnemyInterception
+  - Wrecks
+  - World Canvas
+  - Player Canvas
+  - Sledge
+  - World Rigids
+  - MRT Scan Colliders
+  - Ark
+  - Gamma Scan Colliders
+  - Healing Bullets
+  - Ship UI
+  - Dialogue UI
+  - Dialogue Top UI
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Sledge Map
+    uniqueID: 503404029
+    locked: 0
+  - name: SmallExplosions
+    uniqueID: 2267587005
+    locked: 0
+  - name: Mist
+    uniqueID: 765259765
+    locked: 0
+  - name: Ark Base
+    uniqueID: 1947613541
+    locked: 0
+  - name: Ship UI
+    uniqueID: 2085550665
+    locked: 0
+  m_RenderingLayers:
+  - Default

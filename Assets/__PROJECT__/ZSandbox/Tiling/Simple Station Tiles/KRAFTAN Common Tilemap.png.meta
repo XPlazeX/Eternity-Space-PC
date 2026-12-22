@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: 2eed2e46175646c4b8135b4dcd0f0874
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2162385551830141379
+    second: KRAFTAN Common Tilemap_0
+  - first:
+      213: 8977467144034751881
+    second: KRAFTAN Common Tilemap_1
+  - first:
+      213: 4054904339010115187
+    second: KRAFTAN Common Tilemap_2
+  - first:
+      213: -7854478704692154817
+    second: KRAFTAN Common Tilemap_3
+  - first:
+      213: 1258057578874127693
+    second: KRAFTAN Common Tilemap_4
+  - first:
+      213: 4215668736541378398
+    second: KRAFTAN Common Tilemap_5
+  - first:
+      213: 1349029119820899950
+    second: KRAFTAN Common Tilemap_6
+  - first:
+      213: -7071795371926668766
+    second: KRAFTAN Common Tilemap_7
+  - first:
+      213: -3794079506970921213
+    second: KRAFTAN Common Tilemap_8
+  - first:
+      213: -6226708330106238180
+    second: KRAFTAN Common Tilemap_9
+  - first:
+      213: 6009402493411262972
+    second: KRAFTAN Common Tilemap_10
+  - first:
+      213: -4462254400826650317
+    second: KRAFTAN Common Tilemap_11
+  - first:
+      213: 2595882024868669079
+    second: KRAFTAN Common Tilemap_12
+  - first:
+      213: -8063587201672747104
+    second: KRAFTAN Common Tilemap_13
+  - first:
+      213: 6433717874290119481
+    second: KRAFTAN Common Tilemap_14
+  - first:
+      213: 7247112199779373696
+    second: KRAFTAN Common Tilemap_15
+  - first:
+      213: -6709200763998574527
+    second: KRAFTAN Common Tilemap_16
+  - first:
+      213: -8245029275457177454
+    second: KRAFTAN Common Tilemap_17
+  - first:
+      213: 6578479980174272423
+    second: KRAFTAN Common Tilemap_18
+  - first:
+      213: 4710917303193363373
+    second: KRAFTAN Common Tilemap_19
+  - first:
+      213: -6710574780490928955
+    second: KRAFTAN Common Tilemap_20
+  - first:
+      213: -4335902190913624126
+    second: KRAFTAN Common Tilemap_21
+  - first:
+      213: 8878543059556633283
+    second: KRAFTAN Common Tilemap_22
+  - first:
+      213: 4111439000392040763
+    second: KRAFTAN Common Tilemap_23
+  - first:
+      213: 5177145469876064130
+    second: KRAFTAN Common Tilemap_24
+  - first:
+      213: 6137075090357933257
+    second: KRAFTAN Common Tilemap_25
+  - first:
+      213: 2067764145494019980
+    second: KRAFTAN Common Tilemap_26
+  - first:
+      213: -6385999696736687841
+    second: KRAFTAN Common Tilemap_27
+  - first:
+      213: 2457780120157793568
+    second: KRAFTAN Common Tilemap_28
+  - first:
+      213: -4415643486283073520
+    second: KRAFTAN Common Tilemap_29
+  - first:
+      213: 8613445852346313853
+    second: KRAFTAN Common Tilemap_30
+  - first:
+      213: -1191920405330748883
+    second: KRAFTAN Common Tilemap_31
+  - first:
+      213: -644758297315902878
+    second: KRAFTAN Common Tilemap_32
+  - first:
+      213: -7796749061782635203
+    second: KRAFTAN Common Tilemap_33
+  - first:
+      213: -2963739198753733020
+    second: KRAFTAN Common Tilemap_34
+  - first:
+      213: -7593719201772391142
+    second: KRAFTAN Common Tilemap_35
+  - first:
+      213: 2714779930493503569
+    second: KRAFTAN Common Tilemap_36
+  - first:
+      213: -5903036608061971446
+    second: KRAFTAN Common Tilemap_37
+  - first:
+      213: -8945959700272173440
+    second: KRAFTAN Common Tilemap_38
+  - first:
+      213: -2397384569907195329
+    second: KRAFTAN Common Tilemap_39
+  - first:
+      213: 452000029878331616
+    second: KRAFTAN Common Tilemap_40
+  - first:
+      213: -234359439070271320
+    second: KRAFTAN Common Tilemap_41
+  - first:
+      213: -213464843551902937
+    second: KRAFTAN Common Tilemap_42
+  - first:
+      213: -6652907355792044181
+    second: KRAFTAN Common Tilemap_43
+  - first:
+      213: 9204893961115210056
+    second: KRAFTAN Common Tilemap_44
+  - first:
+      213: -7970106246784760734
+    second: KRAFTAN Common Tilemap_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4bc1916028ec34b8fad7cb2106b1ed
+      internalID: 2162385551830141379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c250dda7479894695283d8d78397e8
+      internalID: 8977467144034751881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c137b670ed1941247a413d2d9f6282d8
+      internalID: 4054904339010115187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_3
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 304
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83d7dd11e353de7479d423b571e55c23
+      internalID: -7854478704692154817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035e8597646bb1245b6ac1180233f6b6
+      internalID: 1258057578874127693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 257
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6952f8864b2fc641baea7350459a710
+      internalID: 4215668736541378398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 257
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944103397d5074e4390008ee81d2f272
+      internalID: 1349029119820899950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 209
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99216af6390ef1846886a6c40b99648a
+      internalID: -7071795371926668766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_8
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 209
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 311492c3b10bcd54cb9b57d446cd50c6
+      internalID: -3794079506970921213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 209
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bd3989aa5516f4fbad9c64da53d513
+      internalID: -6226708330106238180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_10
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e0ecb0029fe9f429e3ca6ff6314ff9
+      internalID: 6009402493411262972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_11
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922305b2c34299449a79a7a8b786c92f
+      internalID: -4462254400826650317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3cc645432412e41a1c2ca3c6074506
+      internalID: 2595882024868669079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_13
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79192765711cd844abfe21ebee688824
+      internalID: -8063587201672747104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 305
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ec531f2959da74db8353f33b960601
+      internalID: 6433717874290119481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 256
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38de99afb69f718499e3437b819d6087
+      internalID: 7247112199779373696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_16
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 256
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dae2935fb51bec4cb96f08e874fa461
+      internalID: -6709200763998574527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_17
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 256
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a582c4af1a1aa394ba6ef43e2f98d15b
+      internalID: -8245029275457177454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_18
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 256
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 037e05ebe6a3c4e45bbcec74350c6443
+      internalID: 6578479980174272423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_19
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 256
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30788bc6275e194c873f96a95cf7b8e
+      internalID: 4710917303193363373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_20
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 209
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c46a9b863f8ae546b34a3f915c86ac3
+      internalID: -6710574780490928955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_21
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 207
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f4ef598ef056d34ca8f24aa7ce63599
+      internalID: -4335902190913624126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_22
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 207
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c387019e45b6f542a25f5d1c526c39e
+      internalID: 8878543059556633283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_23
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 207
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4ab2947466cec34fafbd0d14e47d6dd
+      internalID: 4111439000392040763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_24
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 207
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8984a1eed1ab8ef4e96bccc72bf09ccb
+      internalID: 5177145469876064130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_25
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 207
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5d14b82885d13c498eda9d4e0947bc6
+      internalID: 6137075090357933257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_26
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 112
+        width: 55
+        height: 71
+      alignment: 9
+      pivot: {x: 0.56363636, y: 0.33802816}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99458e203e377174ab6edaac771dc91c
+      internalID: 2067764145494019980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 47
+        width: 62
+        height: 62
+      alignment: 9
+      pivot: {x: 0.38709676, y: 0.61290324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6559bf96c5cafb4f936ea29e588044e
+      internalID: -6385999696736687841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_28
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 96
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac87d03a2508a247ba24ab098ebfab1
+      internalID: 2457780120157793568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_29
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 96
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d751f0c5288904544ae1343f5773bd86
+      internalID: -4415643486283073520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_30
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 96
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876894ddc5ad2174d8c62ae4f28f9b47
+      internalID: 8613445852346313853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_31
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 0
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7403140be94f084193522d9cebb20f9
+      internalID: -1191920405330748883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_32
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6400015ed6c304a8e7d8f14f3a5429
+      internalID: -644758297315902878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_33
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 101e8700bba43bb4ebbf0ae3cca0e522
+      internalID: -7796749061782635203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_34
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33f93045d4e6bf245a72c91a7b10eca5
+      internalID: -2963739198753733020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KRAFTAN Common Tilemap_35
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 96
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3819c2040fc64c458b4c68ec287426f
+      internalID: -7593719201772391142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 703b4bf8df23e464c9b49dccc7217887
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KRAFTAN Common Tilemap_0: 2162385551830141379
+      KRAFTAN Common Tilemap_1: 8977467144034751881
+      KRAFTAN Common Tilemap_10: 6009402493411262972
+      KRAFTAN Common Tilemap_11: -4462254400826650317
+      KRAFTAN Common Tilemap_12: 2595882024868669079
+      KRAFTAN Common Tilemap_13: -8063587201672747104
+      KRAFTAN Common Tilemap_14: 6433717874290119481
+      KRAFTAN Common Tilemap_15: 7247112199779373696
+      KRAFTAN Common Tilemap_16: -6709200763998574527
+      KRAFTAN Common Tilemap_17: -8245029275457177454
+      KRAFTAN Common Tilemap_18: 6578479980174272423
+      KRAFTAN Common Tilemap_19: 4710917303193363373
+      KRAFTAN Common Tilemap_2: 4054904339010115187
+      KRAFTAN Common Tilemap_20: -6710574780490928955
+      KRAFTAN Common Tilemap_21: -4335902190913624126
+      KRAFTAN Common Tilemap_22: 8878543059556633283
+      KRAFTAN Common Tilemap_23: 4111439000392040763
+      KRAFTAN Common Tilemap_24: 5177145469876064130
+      KRAFTAN Common Tilemap_25: 6137075090357933257
+      KRAFTAN Common Tilemap_26: 2067764145494019980
+      KRAFTAN Common Tilemap_27: -6385999696736687841
+      KRAFTAN Common Tilemap_28: 2457780120157793568
+      KRAFTAN Common Tilemap_29: -4415643486283073520
+      KRAFTAN Common Tilemap_3: -7854478704692154817
+      KRAFTAN Common Tilemap_30: 8613445852346313853
+      KRAFTAN Common Tilemap_31: -1191920405330748883
+      KRAFTAN Common Tilemap_32: -644758297315902878
+      KRAFTAN Common Tilemap_33: -7796749061782635203
+      KRAFTAN Common Tilemap_34: -2963739198753733020
+      KRAFTAN Common Tilemap_35: -7593719201772391142
+      KRAFTAN Common Tilemap_36: 2714779930493503569
+      KRAFTAN Common Tilemap_37: -5903036608061971446
+      KRAFTAN Common Tilemap_38: -8945959700272173440
+      KRAFTAN Common Tilemap_39: -2397384569907195329
+      KRAFTAN Common Tilemap_4: 1258057578874127693
+      KRAFTAN Common Tilemap_40: 452000029878331616
+      KRAFTAN Common Tilemap_41: -234359439070271320
+      KRAFTAN Common Tilemap_42: -213464843551902937
+      KRAFTAN Common Tilemap_43: -6652907355792044181
+      KRAFTAN Common Tilemap_44: 9204893961115210056
+      KRAFTAN Common Tilemap_45: -7970106246784760734
+      KRAFTAN Common Tilemap_46: 764598911
+      KRAFTAN Common Tilemap_5: 4215668736541378398
+      KRAFTAN Common Tilemap_6: 1349029119820899950
+      KRAFTAN Common Tilemap_7: -7071795371926668766
+      KRAFTAN Common Tilemap_8: -3794079506970921213
+      KRAFTAN Common Tilemap_9: -6226708330106238180
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

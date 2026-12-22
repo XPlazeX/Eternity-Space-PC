@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b742e930586004ea96dbc7cee1d43d, type: 3}
+  m_Name: LabHiTech
+  m_EditorClassIdentifier: 
+  _blueprints:
+  - inDevelop: 0
+    handingID: 561
+    requirementsID:
+    - _UID: 40
+      _amount: 0
+    cosPrice: 400
+    posPrice: 1
+    sprite: {fileID: 21300000, guid: 0982c90465b1bdf48af1670cb202ad4a, type: 3}
+    localizationID: 30
+  - inDevelop: 0
+    handingID: 562
+    requirementsID:
+    - _UID: 43
+      _amount: 0
+    cosPrice: 150
+    posPrice: 10
+    sprite: {fileID: 21300000, guid: 87e67a8bbf5eb2649a00703a57d4eb6a, type: 3}
+    localizationID: 31

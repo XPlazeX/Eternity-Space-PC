@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96c35efa076cc924d9153ced8746cbf2, type: 3}
+  m_Name: New Scenario Asset
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioAsset
+  nodes:
+  - id: dbg_0
+    debugName: encounter_1
+    logic:
+      rid: 6291079595664867399
+    startConditions:
+      rid: 5545111443742392497
+    endConditions:
+      rid: 5545111443742392489
+    transitionToThis:
+      rid: 6948391906032222379
+    radioMessagesLogicBlock:
+      radioMessageIdOnStart: 
+      radioChannelOnStart: 0
+      radioMessageIdOnEnd: 
+      radioChannelOnEnd: 0
+    disposable: 1
+    endIfOtherNodesStarted: 0
+  - id: reinforcements_10s
+    debugName: reinforcements_10s
+    logic:
+      rid: 5545111466213376174
+    startConditions:
+      rid: 5545111466213376175
+    endConditions:
+      rid: 5545111466213376173
+    transitionToThis:
+      rid: 5545111466213376179
+    radioMessagesLogicBlock:
+      radioMessageIdOnStart: 
+      radioChannelOnStart: 0
+      radioMessageIdOnEnd: 
+      radioChannelOnEnd: 0
+    disposable: 1
+    endIfOtherNodesStarted: 0
+  startNodeIndex: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 5545111443742392489
+      type: {class: ConditionBlock, ns: ScenarioSystem, asm: Assembly-CSharp}
+      data:
+        conditions:
+        - rid: 5545111443742392490
+    - rid: 5545111443742392490
+      type: {class: EncounterClearCondition, ns: , asm: Assembly-CSharp}
+      data:
+        nodeTimeJitter: 5
+        encounterClearConditionMode: 0
+    - rid: 5545111443742392497
+      type: {class: ConditionBlock, ns: ScenarioSystem, asm: Assembly-CSharp}
+      data:
+        conditions:
+        - rid: 5545111443742392498
+    - rid: 5545111443742392498
+      type: {class: ZoneArriveCondition, ns: , asm: Assembly-CSharp}
+      data:
+        targetZoneId: zone_debug1
+        targetZoneTime: 3
+    - rid: 5545111466213376173
+      type: {class: ConditionBlock, ns: ScenarioSystem, asm: Assembly-CSharp}
+      data:
+        conditions:
+        - rid: 5545111466213376177
+    - rid: 5545111466213376174
+      type: {class: EncounterNodeLogics, ns: , asm: Assembly-CSharp}
+      data:
+        waitSledgeEndTransition: 1
+        waitTime: 5
+        encounterDef:
+          runtimeId: 0b4fb5534f375524d80a07f37abb5ce6
+          rareCardProbability: 0.05
+          uncommonCardProbability: 0.2
+          plannedWaitTime: 3
+          plannedBudget: 10
+          plannedCostWeights:
+            cost_1: 1
+            cost_2: 0.5
+            cost_3: 0.15
+            cost_4andMore: 0.06
+          spawnCardsPool:
+            spawnCards:
+            - {fileID: 11400000, guid: f104ce7a2e2876343bf23817e58c4659, type: 2}
+          plannedMaxWeight: 30
+          plannedThresholdWeight: 30
+          plannedPlayCooldown: 0.5
+          bonusWaitTime: 20
+          bonusCostWeights:
+            cost_1: 1
+            cost_2: 0.5
+            cost_3: 0.15
+            cost_4andMore: 0.06
+          bonusCardsPool:
+            spawnCards: []
+          bonusMaxWeight: 2
+          bonusThresholdWeight: 0.5
+          bonusPlayCooldown: 10
+          bonusStopWeightThreshold: 5
+          playFinalCards: 0
+          sortedFinalCardsPool:
+            spawnCards: []
+          finalPlayCooldown: 5
+    - rid: 5545111466213376175
+      type: {class: ConditionBlock, ns: ScenarioSystem, asm: Assembly-CSharp}
+      data:
+        conditions:
+        - rid: 5545111466213376176
+    - rid: 5545111466213376176
+      type: {class: AlarmCondition, ns: , asm: Assembly-CSharp}
+      data:
+        timeSinceAlarmRequirement: 10
+    - rid: 5545111466213376177
+      type: {class: EncounterClearCondition, ns: , asm: Assembly-CSharp}
+      data:
+        nodeTimeJitter: 5
+        encounterClearConditionMode: 0
+    - rid: 5545111466213376179
+      type: {class: InstantTransition, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 6291079595664867399
+      type: {class: EncounterNodeLogics, ns: , asm: Assembly-CSharp}
+      data:
+        waitSledgeEndTransition: 0
+        waitTime: 6
+        encounterDef:
+          runtimeId: c70584e48dc023643a90368d0761b5d4
+          rareCardProbability: 0.05
+          uncommonCardProbability: 0.2
+          plannedWaitTime: 3
+          plannedBudget: 5
+          plannedCostWeights:
+            cost_1: 1
+            cost_2: 0.5
+            cost_3: 0.15
+            cost_4andMore: 0.06
+          spawnCardsPool:
+            spawnCards:
+            - {fileID: 11400000, guid: eabfd96fb6a246c47a601d964fc5be43, type: 2}
+          plannedMaxWeight: 10
+          plannedThresholdWeight: 1.5
+          plannedPlayCooldown: 0.5
+          bonusWaitTime: 20
+          bonusCostWeights:
+            cost_1: 1
+            cost_2: 0.5
+            cost_3: 0.15
+            cost_4andMore: 0.06
+          bonusCardsPool:
+            spawnCards: []
+          bonusMaxWeight: 2
+          bonusThresholdWeight: 0.5
+          bonusPlayCooldown: 10
+          bonusStopWeightThreshold: 0
+          playFinalCards: 1
+          sortedFinalCardsPool:
+            spawnCards: []
+          finalPlayCooldown: 5
+    - rid: 6948391906032222379
+      type: {class: InstantTransition, ns: , asm: Assembly-CSharp}
+      data: 

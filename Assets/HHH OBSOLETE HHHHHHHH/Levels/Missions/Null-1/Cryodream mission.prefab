@@ -1,0 +1,381 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3409399996074538531
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5972983307079532163}
+  - component: {fileID: 4671021735225386770}
+  - component: {fileID: 5112445179432358233}
+  - component: {fileID: 7498908939121929663}
+  - component: {fileID: 4708359300555300469}
+  - component: {fileID: 4152975546508816955}
+  - component: {fileID: 8230334113895228790}
+  m_Layer: 0
+  m_Name: Cryodream mission
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5972983307079532163
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 6697346704661468474}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4671021735225386770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01d147eed48bd4a4eb274ad5ab2001cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _unlockID: 5
+  _boostFirstLevel: 0
+  _firstLevelBonusModulas: 0
+  _levelCount: 1
+  _bonusModuleChoice: 0
+  _startAurite: 50
+  _auritePerLevel: 80
+  _minMaxCosmilite: {x: 0, y: 0}
+  _nameLocalizationID: 1
+  _radioID: 0
+  _customShip: 1
+  _customWeaponModel: DreamGun-0
+  _levelDialogueTriggers: []
+  _completedMissionLobbyDialogue: 
+  _background:
+    _beaconBG: 0
+    _cameraBordersSizeXMultiplier: 0.66
+    _cameraBordersSizeYMultiplier: 0.66
+    _backgroundObjects:
+    - _object: {fileID: 7398196680680271781, guid: db19e1ba9fe648440a4e132e21a9db38,
+        type: 3}
+      _color: {r: 0, g: 0, b: 0, a: 1}
+      _position: {x: 0, y: 0, z: 0}
+      _rotation: 0
+      _rotationSpread: 0
+    _backgroundSpriteFilename: Levels/BG/Simulation
+    _backgroundColor: {r: 0.19668922, g: 0.56590414, b: 0.6415094, a: 1}
+    _flipX: 0
+    _flipY: 0
+    _hasStation: 0
+    _stationSpriteFilename: 
+    _upperColorMult: {r: 0, g: 0.43137258, b: 1, a: 0.07058824}
+    _dustGradient:
+      serializedVersion: 2
+      key0: {r: 0, g: 0, b: 0, a: 1}
+      key1: {r: 0, g: 0.9071305, b: 1, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32960
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    _dustEmissionMultiplier: 0.5
+    _fogGradient:
+      serializedVersion: 2
+      key0: {r: 0, g: 0, b: 0, a: 1}
+      key1: {r: 0, g: 0.024636889, b: 0.1, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32960
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    _fogEmissionMultiplier: 0
+    _windSpeed: 0
+    _objectsToBeaconLevel: 1
+  _soundtrack:
+    _clip: {fileID: 8300000, guid: adc8c6731f3a593448d431c84e4e81c2, type: 3}
+    _volume: 0.436
+    _pitchRandomizing: 0
+  _force: {x: 0, y: 0}
+  _hasBonusSpawn: 0
+  _bonusEnemies: []
+  _bonusCount: 0
+  _bonusLerpBoostOnFinalLevel: 0
+  _bonusSpawnReload: 0
+  _hasStalkers: 0
+  _chance: 0
+  _firstLevelWaveCount: 10
+  _finalLevelWaveCount: 10
+  _startLevelWeight: 6
+  _finalLevelWeight: 18
+  _missionWeightFinalMultiplier: 1
+  _enemyBuffer: 0
+  _reloadSpawnTime: 0.33
+  _levelEnemyDatabase:
+    _levelPacks:
+    - _neededMissionProgress: 0
+      _enemyPackObject: {fileID: 11400000, guid: d8df9cfd634863f46a85e307bad90745,
+        type: 2}
+    _weightMultiplier: 6
+  OnNewWaveStarted:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &5112445179432358233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df4035e971ae16642a54565d7369a169, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _trainingLocalizationFilename: Training
+  _tipCount: 11
+  _controllableText: {fileID: 6677556567886882618, guid: bf7d0160a226e944bb3b7f71624548e8,
+    type: 3}
+  _textPosition: {x: 0, y: 1, z: 0}
+  _spawnObjects:
+  - gameObject: {fileID: 3805544117901422509, guid: d9fecfb4fc236f4439fed00522960956,
+      type: 3}
+    spawnPosition: {x: -4.5, y: 5, z: 0}
+    spawnAngles: 0
+    atPlayerPosition: 0
+  - gameObject: {fileID: 3805544117901422509, guid: d9fecfb4fc236f4439fed00522960956,
+      type: 3}
+    spawnPosition: {x: 4.5, y: 5, z: 0}
+    spawnAngles: 0
+    atPlayerPosition: 0
+--- !u!114 &7498908939121929663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64c3696c89474454786fef539f9e2c9a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _atEveryWave: 0
+  _skipFirstWave: 0
+  _conditionList:
+  - _targetWave: 0
+    _byPercentage: 0
+    _targetPercentage: 0
+  - _targetWave: 4
+    _byPercentage: 0
+    _targetPercentage: 0
+  - _targetWave: 8
+    _byPercentage: 0
+    _targetPercentage: 0
+  - _targetWave: 11
+    _byPercentage: 0
+    _targetPercentage: 0
+  _dialogueFilenames:
+  - Training-Training_Intro
+  - Training-Training_Med
+  - Training-Training_Protest
+  - Training-Training_Final
+--- !u!114 &4708359300555300469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11866ac1621c3b04a8afee13a97caf95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _atEveryWave: 0
+  _skipFirstWave: 0
+  _conditionList:
+  - _targetWave: 3
+    _byPercentage: 0
+    _targetPercentage: 0
+  - _targetWave: 4
+    _byPercentage: 0
+    _targetPercentage: 0
+  _enemyPacksList:
+  - _enemyPackObject: {fileID: 11400000, guid: 331ca27adfadb3745a71e1f89c74d35a, type: 2}
+  - _enemyPackObject: {fileID: 11400000, guid: 95791305ecd76c043b498610f7295812, type: 2}
+--- !u!114 &4152975546508816955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 479719f5a7999a0418b40f43fc8a10ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _atEveryWave: 0
+  _skipFirstWave: 0
+  _conditionList:
+  - _targetWave: 4
+    _byPercentage: 0
+    _targetPercentage: 0
+  - _targetWave: 8
+    _byPercentage: 0
+    _targetPercentage: 0
+  - _targetWave: 11
+    _byPercentage: 0
+    _targetPercentage: 0
+  _spawnObjects:
+  - gameObject: {fileID: 2993780487381222007, guid: 775c9f83c9c918e488ce1eefff099ab9,
+      type: 3}
+    spawnPosition: {x: 0, y: 0, z: 0}
+    spawnAngles: 0
+    atPlayerPosition: 0
+  - gameObject: {fileID: 3990426208589283306, guid: 59f0c1305a0646c4f9c6f5026617c5fc,
+      type: 3}
+    spawnPosition: {x: 0, y: 0, z: 0}
+    spawnAngles: 0
+    atPlayerPosition: 0
+  - gameObject: {fileID: 9069206062416828815, guid: 362c2c5f83d15a24597cce39fbba85b6,
+      type: 3}
+    spawnPosition: {x: 0, y: 25, z: 0}
+    spawnAngles: 0
+    atPlayerPosition: 0
+--- !u!114 &8230334113895228790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409399996074538531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6e341d092828c148921bb42406c44cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _icon: {fileID: 0}
+  _selfLoadOnStart: 1
+  _operators:
+  - _statName: PickupChanceMultiplier
+    _typeOperation: 0
+    _operationValue: 0
+    _negativeSetsToZero: 1
+  _healthOperators: []
+--- !u!1001 &6693674749216208704
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 5972983307079532163}
+    m_Modifications:
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 264764569839649458, guid: ee7a17341807e0a42bb032f6ca8c772d,
+        type: 3}
+      propertyPath: m_Name
+      value: InteriorSoundDisabler
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ee7a17341807e0a42bb032f6ca8c772d, type: 3}
+--- !u!4 &6697346704661468474 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6039481038824058, guid: ee7a17341807e0a42bb032f6ca8c772d,
+    type: 3}
+  m_PrefabInstance: {fileID: 6693674749216208704}
+  m_PrefabAsset: {fileID: 0}

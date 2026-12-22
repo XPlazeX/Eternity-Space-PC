@@ -1,0 +1,2431 @@
+fileFormatVersion: 2
+guid: 86117f8b73d2b784e876dec22c4d0ff2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -387342544266515789
+    second: Stalkers_0
+  - first:
+      213: -4388333172803967290
+    second: Stalkers_1
+  - first:
+      213: 4689782517603456390
+    second: Stalkers_2
+  - first:
+      213: -8930401706834113648
+    second: Stalkers_3
+  - first:
+      213: 2997279646443592712
+    second: Stalkers_4
+  - first:
+      213: 6936501220298333624
+    second: Stalkers_5
+  - first:
+      213: 8879814329266520710
+    second: Stalkers_6
+  - first:
+      213: 7753100683650133592
+    second: Stalkers_7
+  - first:
+      213: 9218031987718131582
+    second: Stalkers_8
+  - first:
+      213: 1889181995351254036
+    second: Stalkers_9
+  - first:
+      213: 4575258339404595225
+    second: Stalkers_10
+  - first:
+      213: -3186601724516808096
+    second: Stalkers_11
+  - first:
+      213: 7402817916908154854
+    second: Stalkers_12
+  - first:
+      213: 4262885117829850231
+    second: Stalkers_13
+  - first:
+      213: -2420092156593970625
+    second: Stalkers_14
+  - first:
+      213: -4201180461623862650
+    second: Stalkers_15
+  - first:
+      213: 7569242436398746453
+    second: Stalkers_16
+  - first:
+      213: 3284298594937845963
+    second: Stalkers_17
+  - first:
+      213: 2961312891050446112
+    second: Stalkers_18
+  - first:
+      213: 7529359414774181218
+    second: Stalkers_19
+  - first:
+      213: 1648756319733091423
+    second: Stalkers_20
+  - first:
+      213: 6539116015082432315
+    second: Stalkers_21
+  - first:
+      213: 9067795435768308679
+    second: Stalkers_23
+  - first:
+      213: 3631829972907378957
+    second: Stalkers_24
+  - first:
+      213: 814210056302094879
+    second: Stalkers_25
+  - first:
+      213: 1120717882847054568
+    second: Stalkers_26
+  - first:
+      213: -4090156899128681285
+    second: Stalkers_27
+  - first:
+      213: -2017283047316449895
+    second: Stalkers_28
+  - first:
+      213: -7788160220313854260
+    second: Stalkers_29
+  - first:
+      213: 1754181803239461387
+    second: Stalkers_30
+  - first:
+      213: 675665246910743641
+    second: Stalkers_31
+  - first:
+      213: 7731914182391446284
+    second: Stalkers_32
+  - first:
+      213: -1578649159553074337
+    second: Stalkers_33
+  - first:
+      213: -5858275128106819454
+    second: Stalkers_34
+  - first:
+      213: -4753796112056851242
+    second: Stalkers_35
+  - first:
+      213: 1865859682185796927
+    second: Stalkers_36
+  - first:
+      213: -7712453393043239888
+    second: Stalkers_37
+  - first:
+      213: -4314697358269608139
+    second: Stalkers_38
+  - first:
+      213: 8410058710012514295
+    second: Stalkers_39
+  - first:
+      213: -5361769428406103759
+    second: Stalkers_40
+  - first:
+      213: -1558301112632985103
+    second: Stalkers_43
+  - first:
+      213: -8135593958717537568
+    second: Stalkers_44
+  - first:
+      213: 4065982246310074956
+    second: Stalkers_45
+  - first:
+      213: 1013232626793833114
+    second: Stalkers_46
+  - first:
+      213: -1028772667247287513
+    second: Stalkers_47
+  - first:
+      213: 3819928744405987838
+    second: Stalkers_48
+  - first:
+      213: 993257155919520405
+    second: Stalkers_49
+  - first:
+      213: -6108675840502041088
+    second: Stalkers_50
+  - first:
+      213: 1665303409955679815
+    second: Stalkers_51
+  - first:
+      213: -2161471182383477113
+    second: Stalkers_52
+  - first:
+      213: -5551946762659362852
+    second: Stalkers_53
+  - first:
+      213: -295648141412073563
+    second: Stalkers_54
+  - first:
+      213: -3444619957222026232
+    second: Stalkers_55
+  - first:
+      213: 7920051302877492280
+    second: Stalkers_56
+  - first:
+      213: -1537584323292427355
+    second: Stalkers_57
+  - first:
+      213: 8752188736357166672
+    second: Stalkers_58
+  - first:
+      213: 8530339260252048670
+    second: Stalkers_59
+  - first:
+      213: 5107301309898011558
+    second: Stalkers_60
+  - first:
+      213: 6676088232020378453
+    second: Stalkers_61
+  - first:
+      213: -3514673352100825902
+    second: Stalkers_62
+  - first:
+      213: -50870281911336072
+    second: Stalkers_63
+  - first:
+      213: 8954884434882355140
+    second: Stalkers_64
+  - first:
+      213: 6731621568215992105
+    second: Stalkers_65
+  - first:
+      213: 3280406366128137384
+    second: Stalkers_66
+  - first:
+      213: -6065680888479577426
+    second: Stalkers_67
+  - first:
+      213: -619819975730050753
+    second: Stalkers_68
+  - first:
+      213: -5137895088461703490
+    second: Stalkers_69
+  - first:
+      213: 7283105115088975079
+    second: Stalkers_70
+  - first:
+      213: -49973160505981649
+    second: Stalkers_71
+  - first:
+      213: -7828819592769343424
+    second: Stalkers_72
+  - first:
+      213: 4664453071676052075
+    second: Stalkers_73
+  - first:
+      213: 2353873317107648524
+    second: Stalkers_74
+  - first:
+      213: -7893977227451468155
+    second: Stalkers_75
+  - first:
+      213: -5854653544783459848
+    second: Stalkers_76
+  - first:
+      213: -8677154572303812604
+    second: Stalkers_77
+  - first:
+      213: 3634066817021113237
+    second: Stalkers_78
+  - first:
+      213: -3739880183153744955
+    second: Stalkers_79
+  - first:
+      213: 8203906309674984267
+    second: Stalkers_80
+  - first:
+      213: -5516329442302671448
+    second: Stalkers_81
+  - first:
+      213: 3746268378163512440
+    second: Stalkers_82
+  - first:
+      213: 6478739943307564210
+    second: Stalkers_83
+  - first:
+      213: 4593149447322950581
+    second: Stalkers_22
+  - first:
+      213: 858599317456061725
+    second: Stalkers_41
+  - first:
+      213: -6101025581560189699
+    second: Stalkers_42
+  - first:
+      213: 214569701418538410
+    second: Stalkers_84
+  - first:
+      213: -9198111520278515174
+    second: Stalkers_85
+  - first:
+      213: -7329967452718017615
+    second: Stalkers_86
+  - first:
+      213: 5624350078667929186
+    second: Stalkers_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stalkers_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 230
+        width: 47
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba299a1202ef9af0800000000000000
+      internalID: -387342544266515789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 233
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c6e4feca328913c0800000000000000
+      internalID: -4388333172803967290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 222
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 685579b2a54751140800000000000000
+      internalID: 4689782517603456390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 238
+        width: 35
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b4c9286f6d01480800000000000000
+      internalID: -8930401706834113648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 220
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c57ca45f9789920800000000000000
+      internalID: 2997279646443592712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 220
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd12f3db17634060800000000000000
+      internalID: 6936501220298333624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_6
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 230
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 682ca5fc5107b3b70800000000000000
+      internalID: 8879814329266520710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_7
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 227
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85eedcc7efb889b60800000000000000
+      internalID: 7753100683650133592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_8
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 227
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f802ce0470def70800000000000000
+      internalID: 9218031987718131582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_9
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 244
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 414a9f4f309b73a10800000000000000
+      internalID: 1889181995351254036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_10
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 198
+        width: 19
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910cadb08359e7f30800000000000000
+      internalID: 4575258339404595225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a47896d9ae6c3d0800000000000000
+      internalID: -3186601724516808096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 232
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef25327ca71cb660800000000000000
+      internalID: 7402817916908154854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_13
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 231
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7742c8ecd6fc82b30800000000000000
+      internalID: 4262885117829850231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_14
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 236
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f32e18a710b1a6ed0800000000000000
+      internalID: -2420092156593970625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_15
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 240
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68a199301a862b5c0800000000000000
+      internalID: -4201180461623862650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_16
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 231
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b0c5074e95b0960800000000000000
+      internalID: 7569242436398746453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_17
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc8b59fcb2c249d20800000000000000
+      internalID: 3284298594937845963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_18
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 242
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02dc8db7262b81920800000000000000
+      internalID: 2961312891050446112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_19
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 245
+        width: 8
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26dabd7de78ad7860800000000000000
+      internalID: 7529359414774181218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 205
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c0fd6232f81e610800000000000000
+      internalID: 1648756319733091423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 199
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b376e08be5b9fba50800000000000000
+      internalID: 6539116015082432315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 167
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3e0e4d7e747dd70800000000000000
+      internalID: 9067795435768308679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_24
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 212
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09c2cb3e1ad66230800000000000000
+      internalID: 3631829972907378957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_25
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 218
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1aef6a7bb7ac4b00800000000000000
+      internalID: 814210056302094879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eac6840af69d8f00800000000000000
+      internalID: 1120717882847054568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_27
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 201
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc52d788f7dc37c0800000000000000
+      internalID: -4090156899128681285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_28
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 193
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9951949a1cb2104e0800000000000000
+      internalID: -2017283047316449895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_29
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 200
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cce5d560b85eae390800000000000000
+      internalID: -7788160220313854260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_30
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 173
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02da855e0b185810800000000000000
+      internalID: 1754181803239461387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_31
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 143
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954013556f1706900800000000000000
+      internalID: 675665246910743641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_32
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 175
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b3f33cbf64d4b60800000000000000
+      internalID: 7731914182391446284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_33
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 174
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5bbed314f2871ae0800000000000000
+      internalID: -1578649159553074337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_34
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 170
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280efa83fc933bea0800000000000000
+      internalID: -5858275128106819454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_35
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 150
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d4e73e6f9f170eb0800000000000000
+      internalID: -4753796112056851242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_36
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 120
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d5865ce7dd4e910800000000000000
+      internalID: 1865859682185796927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_37
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 148
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03cc6e8508cd7f490800000000000000
+      internalID: -7712453393043239888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_38
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 121
+        width: 20
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f0607ec9d1f14c0800000000000000
+      internalID: -4314697358269608139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ffc97e96d786b470800000000000000
+      internalID: 8410058710012514295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_40
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 132
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1311e4cdc1b2795b0800000000000000
+      internalID: -5361769428406103759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_43
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 84
+        width: 24
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f93a60f46dcf5ae0800000000000000
+      internalID: -1558301112632985103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_44
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 118
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2c3d51660981f80800000000000000
+      internalID: -8135593958717537568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 63
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a5b5e7f454d6830800000000000000
+      internalID: 4065982246310074956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_46
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 87
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a92e1eaa4b9bf0e00800000000000000
+      internalID: 1013232626793833114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_47
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 61
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7232816b5b019b1f0800000000000000
+      internalID: -1028772667247287513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_48
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 78
+        width: 71
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef17f9544fc130530800000000000000
+      internalID: 3819928744405987838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592a23dee12c8cd00800000000000000
+      internalID: 993257155919520405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_50
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 63
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0067dde20bf993ba0800000000000000
+      internalID: -6108675840502041088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_51
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 69
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ea7a1d0a85c1710800000000000000
+      internalID: 1665303409955679815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_52
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 61
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e0acd5969e002e0800000000000000
+      internalID: -2161471182383477113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_53
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 61
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd70fc7b5d583f2b0800000000000000
+      internalID: -5551946762659362852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_54
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 62
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aff0a0f495a5ebf0800000000000000
+      internalID: -295648141412073563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_55
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 61
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8045f8736604230d0800000000000000
+      internalID: -3444619957222026232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_56
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 62
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 834f1ee92bca9ed60800000000000000
+      internalID: 7920051302877492280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_57
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 59
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ab02f5543769aae0800000000000000
+      internalID: -1537584323292427355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_58
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 66
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: 0.5, y: 0.72222304}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e6ebdd845067970800000000000000
+      internalID: 8752188736357166672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d44ec8c5ad16670800000000000000
+      internalID: 8530339260252048670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_60
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 22
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3bb515b77c0e640800000000000000
+      internalID: 5107301309898011558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_61
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 35
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5538db620ea36ac50800000000000000
+      internalID: 6676088232020378453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_62
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 35
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4bf72353f593fc0800000000000000
+      internalID: -3514673352100825902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_63
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 35
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8730d058fb54b4ff0800000000000000
+      internalID: -50870281911336072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_64
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 36
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf56d1d2f3264c70800000000000000
+      internalID: 8954884434882355140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_65
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 33
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9274fdf86268b6d50800000000000000
+      internalID: 6731621568215992105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 30
+        width: 47
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a46ffba538568d20800000000000000
+      internalID: 3280406366128137384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_67
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 34
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaa8c498e5f52dba0800000000000000
+      internalID: -6065680888479577426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_68
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 34
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f394be91405f567f0800000000000000
+      internalID: -619819975730050753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_69
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 23
+        height: 41
+      alignment: 9
+      pivot: {x: 0.50305974, y: 0.65292835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6140783a782b8b0800000000000000
+      internalID: -5137895088461703490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_70
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e475beb389c21560800000000000000
+      internalID: 7283105115088975079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f25ccbfdca57e4ff0800000000000000
+      internalID: -49973160505981649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_72
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0407d5a2f027a5390800000000000000
+      internalID: -7828819592769343424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_73
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2
+        width: 53
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b621bb8fa577bb040800000000000000
+      internalID: 4664453071676052075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_74
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 51
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c08c8708f43aaa020800000000000000
+      internalID: 2353873317107648524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_75
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 0
+        width: 15
+        height: 33
+      alignment: 9
+      pivot: {x: 0.7007487, y: 0.5161199}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5867bb42985f27290800000000000000
+      internalID: -7893977227451468155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_76
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 21
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9433cce9710cea0800000000000000
+      internalID: -5854653544783459848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_77
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 0
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408bca8d3ed849780800000000000000
+      internalID: -8677154572303812604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_78
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 53
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 593f396148cce6230800000000000000
+      internalID: 3634066817021113237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_79
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 0
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c32994c9c6491cc0800000000000000
+      internalID: -3739880183153744955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_80
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4363ce82512ad170800000000000000
+      internalID: 8203906309674984267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a54587599f0273b0800000000000000
+      internalID: -5516329442302671448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_82
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1
+        width: 22
+        height: 19
+      alignment: 9
+      pivot: {x: 0.34024602, y: 0.5521303}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87407b9cd3b6df330800000000000000
+      internalID: 3746268378163512440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_83
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b45bf017ab19e950800000000000000
+      internalID: 6478739943307564210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_22
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 220
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb57f736152ebf30800000000000000
+      internalID: 4593149447322950581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_41
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 65
+        width: 22
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.725736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d158c59b78b5aeb00800000000000000
+      internalID: 858599317456061725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_42
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 132
+        width: 27
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3111274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfca885ee8dc45ba0800000000000000
+      internalID: -6101025581560189699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_84
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 132
+        width: 15
+        height: 52
+      alignment: 9
+      pivot: {x: 0.7411214, y: 0.082673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa51d90b10e4af200800000000000000
+      internalID: 214569701418538410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_85
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 185
+        width: 19
+        height: 37
+      alignment: 9
+      pivot: {x: 0.86287165, y: 0.06011468}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12fe555e4eb95080800000000000000
+      internalID: -9198111520278515174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_86
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 224
+        width: 5
+        height: 7
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6383994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b351950079b64a90800000000000000
+      internalID: -7329967452718017615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stalkers_87
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 181
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2663173f894bd0e40800000000000000
+      internalID: 5624350078667929186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Stalkers_0: -387342544266515789
+      Stalkers_1: -4388333172803967290
+      Stalkers_10: 4575258339404595225
+      Stalkers_11: -3186601724516808096
+      Stalkers_12: 7402817916908154854
+      Stalkers_13: 4262885117829850231
+      Stalkers_14: -2420092156593970625
+      Stalkers_15: -4201180461623862650
+      Stalkers_16: 7569242436398746453
+      Stalkers_17: 3284298594937845963
+      Stalkers_18: 2961312891050446112
+      Stalkers_19: 7529359414774181218
+      Stalkers_2: 4689782517603456390
+      Stalkers_20: 1648756319733091423
+      Stalkers_21: 6539116015082432315
+      Stalkers_22: 4593149447322950581
+      Stalkers_23: 9067795435768308679
+      Stalkers_24: 3631829972907378957
+      Stalkers_25: 814210056302094879
+      Stalkers_26: 1120717882847054568
+      Stalkers_27: -4090156899128681285
+      Stalkers_28: -2017283047316449895
+      Stalkers_29: -7788160220313854260
+      Stalkers_3: -8930401706834113648
+      Stalkers_30: 1754181803239461387
+      Stalkers_31: 675665246910743641
+      Stalkers_32: 7731914182391446284
+      Stalkers_33: -1578649159553074337
+      Stalkers_34: -5858275128106819454
+      Stalkers_35: -4753796112056851242
+      Stalkers_36: 1865859682185796927
+      Stalkers_37: -7712453393043239888
+      Stalkers_38: -4314697358269608139
+      Stalkers_39: 8410058710012514295
+      Stalkers_4: 2997279646443592712
+      Stalkers_40: -5361769428406103759
+      Stalkers_41: 858599317456061725
+      Stalkers_42: -6101025581560189699
+      Stalkers_43: -1558301112632985103
+      Stalkers_44: -8135593958717537568
+      Stalkers_45: 4065982246310074956
+      Stalkers_46: 1013232626793833114
+      Stalkers_47: -1028772667247287513
+      Stalkers_48: 3819928744405987838
+      Stalkers_49: 993257155919520405
+      Stalkers_5: 6936501220298333624
+      Stalkers_50: -6108675840502041088
+      Stalkers_51: 1665303409955679815
+      Stalkers_52: -2161471182383477113
+      Stalkers_53: -5551946762659362852
+      Stalkers_54: -295648141412073563
+      Stalkers_55: -3444619957222026232
+      Stalkers_56: 7920051302877492280
+      Stalkers_57: -1537584323292427355
+      Stalkers_58: 8752188736357166672
+      Stalkers_59: 8530339260252048670
+      Stalkers_6: 8879814329266520710
+      Stalkers_60: 5107301309898011558
+      Stalkers_61: 6676088232020378453
+      Stalkers_62: -3514673352100825902
+      Stalkers_63: -50870281911336072
+      Stalkers_64: 8954884434882355140
+      Stalkers_65: 6731621568215992105
+      Stalkers_66: 3280406366128137384
+      Stalkers_67: -6065680888479577426
+      Stalkers_68: -619819975730050753
+      Stalkers_69: -5137895088461703490
+      Stalkers_7: 7753100683650133592
+      Stalkers_70: 7283105115088975079
+      Stalkers_71: -49973160505981649
+      Stalkers_72: -7828819592769343424
+      Stalkers_73: 4664453071676052075
+      Stalkers_74: 2353873317107648524
+      Stalkers_75: -7893977227451468155
+      Stalkers_76: -5854653544783459848
+      Stalkers_77: -8677154572303812604
+      Stalkers_78: 3634066817021113237
+      Stalkers_79: -3739880183153744955
+      Stalkers_8: 9218031987718131582
+      Stalkers_80: 8203906309674984267
+      Stalkers_81: -5516329442302671448
+      Stalkers_82: 3746268378163512440
+      Stalkers_83: 6478739943307564210
+      Stalkers_84: 214569701418538410
+      Stalkers_85: -9198111520278515174
+      Stalkers_86: -7329967452718017615
+      Stalkers_87: 5624350078667929186
+      Stalkers_9: 1889181995351254036
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

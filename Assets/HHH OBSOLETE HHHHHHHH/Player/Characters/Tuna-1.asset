@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dee4ddcb0936c0e4eaeaa05c898744f9, type: 3}
+  m_Name: Tuna-1
+  m_EditorClassIdentifier: 
+  _skinnedShips:
+  - {fileID: 1260780666538092923, guid: dcf140f5ade09f64d81cdd8a984df422, type: 3}
+  - {fileID: 1260780666538092923, guid: 37b8e4bcb72b61448a211bb4abc4caf3, type: 3}
+  - {fileID: 1260780666538092923, guid: 89782ab9aff66f2419d5f5466d5f530f, type: 3}
+  _class: 0
+  _hitPoints: 100
+  _boostedHitPoints: 120
+  _armorPoints: 10
+  _boostedArmorPoints: 20
+  _handingModules: []

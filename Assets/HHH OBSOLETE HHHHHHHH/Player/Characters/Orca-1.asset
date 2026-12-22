@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dee4ddcb0936c0e4eaeaa05c898744f9, type: 3}
+  m_Name: Orca-1
+  m_EditorClassIdentifier: 
+  _skinnedShips:
+  - {fileID: 1260780666538092923, guid: 10c585a90f8bfc343ae32b860a58afb1, type: 3}
+  - {fileID: 1260780666538092923, guid: d9a19f85bef5115419becfc1d33db42a, type: 3}
+  - {fileID: 1260780666538092923, guid: 8f55b4759b1b72949a95a58296de15e3, type: 3}
+  _class: 1
+  _hitPoints: 120
+  _boostedHitPoints: 140
+  _armorPoints: 7
+  _boostedArmorPoints: 14
+  _handingModules:
+  - {fileID: 1554671533882739457, guid: 456abe146ca965f44af586d15c711ee2, type: 3}

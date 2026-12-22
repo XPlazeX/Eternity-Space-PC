@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/__PROJECT__/--- Scenes ---------------/Intro.unity
+    guid: 306d2eeb5b58b434aace63e9c09dbf50
+  - enabled: 0
+    path: Assets/__PROJECT__/--- Scenes ---------------/Lobby.unity
+    guid: 4a0a5d2dd99feb34b947b3a93f3d6a38
+  - enabled: 0
+    path: Assets/__PROJECT__/--- Scenes ---------------/MissionMenu.unity
+    guid: 31e241fc810edce43a68ba8a769d0d45
+  - enabled: 1
+    path: Assets/__PROJECT__/--- Scenes ---------------/Game.unity
+    guid: ae1bac81c36570c46b7b2bbf6027b13a
+  m_configObjects:
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 42944cae7b1594441a6c99307365b31a, type: 2}
+    com.unity.addressableassets: {fileID: 11400000, guid: 71bebe2692c76454cb7ff27232249332, type: 2}
+  m_UseUCBPForAssetBundles: 0

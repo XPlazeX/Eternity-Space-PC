@@ -1,0 +1,2665 @@
+fileFormatVersion: 2
+guid: 0cf14bde9959a434a9d46714b9cd723c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6758854398591915360
+    second: Modulas_0
+  - first:
+      213: 4211065365324127356
+    second: Modulas_1
+  - first:
+      213: -6644556464896919635
+    second: Modulas_2
+  - first:
+      213: 1802297219522750923
+    second: Modulas_3
+  - first:
+      213: 2479076137170739074
+    second: Modulas_4
+  - first:
+      213: -7228365511018803363
+    second: Modulas_5
+  - first:
+      213: -5986465274598063849
+    second: Modulas_6
+  - first:
+      213: -6053649782100523167
+    second: Modulas_7
+  - first:
+      213: -3790294416105722194
+    second: Modulas_8
+  - first:
+      213: -5874924470837345246
+    second: Modulas_9
+  - first:
+      213: -8115384170213869506
+    second: Modulas_10
+  - first:
+      213: 5759273032523267841
+    second: Modulas_11
+  - first:
+      213: 7496483734380707681
+    second: Modulas_12
+  - first:
+      213: -8641623055692914837
+    second: Modulas_13
+  - first:
+      213: -5825944297151511694
+    second: Modulas_14
+  - first:
+      213: 6620547083845811928
+    second: Modulas_15
+  - first:
+      213: 2495190412232673027
+    second: Modulas_16
+  - first:
+      213: 4244167139381170431
+    second: Modulas_17
+  - first:
+      213: -6853984363911874538
+    second: Modulas_18
+  - first:
+      213: 2545695769039041734
+    second: Modulas_19
+  - first:
+      213: -2986542305211273362
+    second: Modulas_20
+  - first:
+      213: 1683192203325021238
+    second: Modulas_21
+  - first:
+      213: -225892001142014658
+    second: Modulas_22
+  - first:
+      213: -8106133203565678152
+    second: Modulas_23
+  - first:
+      213: -2587515511804247564
+    second: Modulas_24
+  - first:
+      213: 4729934368453200152
+    second: Modulas_25
+  - first:
+      213: 7181743542883719911
+    second: Modulas_26
+  - first:
+      213: -6626688340533118503
+    second: Modulas_27
+  - first:
+      213: 5016275570971290619
+    second: Modulas_28
+  - first:
+      213: 3121769139708340284
+    second: Modulas_29
+  - first:
+      213: 3311838602617596883
+    second: Modulas_30
+  - first:
+      213: -3147654496591440707
+    second: Modulas_31
+  - first:
+      213: -7344081711212776471
+    second: Modulas_32
+  - first:
+      213: -2027975363475715562
+    second: Modulas_33
+  - first:
+      213: -3876841018383322837
+    second: Modulas_34
+  - first:
+      213: -6902425474877182278
+    second: Modulas_35
+  - first:
+      213: 7555359100117883097
+    second: Modulas_36
+  - first:
+      213: -3947750796627556983
+    second: Modulas_37
+  - first:
+      213: 587063135245162896
+    second: Modulas_38
+  - first:
+      213: 1896993403958646014
+    second: Modulas_39
+  - first:
+      213: 4361700405160639532
+    second: Modulas_40
+  - first:
+      213: -2216490386127411780
+    second: Modulas_41
+  - first:
+      213: -4694520748145277773
+    second: Modulas_42
+  - first:
+      213: -7456308299766755963
+    second: Modulas_43
+  - first:
+      213: 7671146549307363630
+    second: Modulas_44
+  - first:
+      213: -8767747771272889471
+    second: Modulas_45
+  - first:
+      213: 2341458023180977524
+    second: Modulas_46
+  - first:
+      213: -6286730174482620353
+    second: Modulas_47
+  - first:
+      213: -6999685460105605254
+    second: Modulas_48
+  - first:
+      213: -4926216789224947140
+    second: Modulas_49
+  - first:
+      213: -2465490547210910336
+    second: Modulas_50
+  - first:
+      213: -2697051486107901474
+    second: Modulas_51
+  - first:
+      213: 3182899555715057722
+    second: Modulas_52
+  - first:
+      213: -9009654835890688079
+    second: Modulas_53
+  - first:
+      213: 4003176489208277059
+    second: Modulas_54
+  - first:
+      213: 3533636177874472454
+    second: Modulas_55
+  - first:
+      213: 7583056593389033771
+    second: Modulas_56
+  - first:
+      213: 6007845203781265403
+    second: Modulas_57
+  - first:
+      213: -9011237718387181985
+    second: Modulas_58
+  - first:
+      213: -2449297595632078617
+    second: Modulas_59
+  - first:
+      213: 6316984991569596155
+    second: Modulas_60
+  - first:
+      213: 4935016333403136896
+    second: Modulas_61
+  - first:
+      213: 3195142790472975193
+    second: Modulas_62
+  - first:
+      213: -4965150953101515848
+    second: Modulas_63
+  - first:
+      213: -387030083372111617
+    second: Modulas_64
+  - first:
+      213: -3286699915468486421
+    second: Modulas_65
+  - first:
+      213: -3945041685880999870
+    second: Modulas_66
+  - first:
+      213: -4157929502608618113
+    second: Modulas_67
+  - first:
+      213: -8042902019690920503
+    second: Modulas_68
+  - first:
+      213: -265763681247994349
+    second: Modulas_69
+  - first:
+      213: 7747018410524335362
+    second: Modulas_70
+  - first:
+      213: -5602074835142964409
+    second: Modulas_71
+  - first:
+      213: -6985168593315939648
+    second: Modulas_72
+  - first:
+      213: -8482344806430735785
+    second: Modulas_73
+  - first:
+      213: 6274793770559598965
+    second: Modulas_74
+  - first:
+      213: 1585997138535321664
+    second: Modulas_75
+  - first:
+      213: 2992302194975070665
+    second: Modulas_76
+  - first:
+      213: -5330020357552321589
+    second: Modulas_77
+  - first:
+      213: 5779754845883803279
+    second: Modulas_78
+  - first:
+      213: -5044322530430915383
+    second: Modulas_79
+  - first:
+      213: -6959942850481055727
+    second: Modulas_80
+  - first:
+      213: 5810565362257694513
+    second: Modulas_81
+  - first:
+      213: 333746847313038028
+    second: Modulas_82
+  - first:
+      213: -5076832928907939232
+    second: Modulas_83
+  - first:
+      213: 3891983510430241320
+    second: Modulas_84
+  - first:
+      213: 3583936168680040780
+    second: Modulas_85
+  - first:
+      213: -562392105161729453
+    second: Modulas_86
+  - first:
+      213: 6787500100286687185
+    second: Modulas_87
+  - first:
+      213: -6937443992201184903
+    second: Modulas_88
+  - first:
+      213: -4269530012425691479
+    second: Modulas_89
+  - first:
+      213: 3164138838659217986
+    second: Modulas_90
+  - first:
+      213: -5364343158467559209
+    second: Modulas_91
+  - first:
+      213: 3757786075582617735
+    second: Modulas_92
+  - first:
+      213: 2230597204663853176
+    second: Modulas_93
+  - first:
+      213: -2533468900247392296
+    second: Modulas_94
+  - first:
+      213: -1162098817296594263
+    second: Modulas_95
+  - first:
+      213: 5591198252088994059
+    second: Modulas_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Modulas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06558acf3464ccd50800000000000000
+      internalID: 6758854398591915360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_1
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c581a73a5b07a30800000000000000
+      internalID: 4211065365324127356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_2
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da73bcb791bc9c3a0800000000000000
+      internalID: -6644556464896919635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9e35da5cb030910800000000000000
+      internalID: 1802297219522750923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_4
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f953fac92776220800000000000000
+      internalID: 2479076137170739074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_5
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5f0a018ddfafab90800000000000000
+      internalID: -7228365511018803363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7110f57ec8dcbeca0800000000000000
+      internalID: -5986465274598063849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_7
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1670747c89d1dfba0800000000000000
+      internalID: -6053649782100523167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_8
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae2fd57f4b266bc0800000000000000
+      internalID: -3790294416105722194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2248d790253187ea0800000000000000
+      internalID: -5874924470837345246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e38f296281d506f80800000000000000
+      internalID: -8115384170213869506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_11
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f39042f4c0def40800000000000000
+      internalID: 5759273032523267841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f71440d3cd80860800000000000000
+      internalID: 7496483734380707681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_13
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f199abd99c21880800000000000000
+      internalID: -8641623055692914837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_14
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27342176786162fa0800000000000000
+      internalID: -5825944297151511694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8deb06fde78e0eb50800000000000000
+      internalID: 6620547083845811928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 307c618b572b0a220800000000000000
+      internalID: 2495190412232673027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff05336d68f46ea30800000000000000
+      internalID: 4244167139381170431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_18
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61873f4f881c1e0a0800000000000000
+      internalID: -6853984363911874538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_19
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c479c370d0245320800000000000000
+      internalID: 2545695769039041734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_20
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6fa437c89bad86d0800000000000000
+      internalID: -2986542305211273362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63c15e71466eb5710800000000000000
+      internalID: 1683192203325021238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_22
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3df35afb687ddcf0800000000000000
+      internalID: -225892001142014658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_23
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1f77bacca318f80800000000000000
+      internalID: -8106133203565678152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_24
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1481ce95c471cd0800000000000000
+      internalID: -2587515511804247564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_25
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81980927f3a14a140800000000000000
+      internalID: 4729934368453200152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_26
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea1a85a3bdaaa360800000000000000
+      internalID: 7181743542883719911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9fc4160164904a0800000000000000
+      internalID: -6626688340533118503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_28
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfba63fed046d9540800000000000000
+      internalID: 5016275570971290619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_29
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38a7132e70c25b20800000000000000
+      internalID: 3121769139708340284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_30
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dba27689a306fd20800000000000000
+      internalID: 3311838602617596883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_31
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db4910f89e84154d0800000000000000
+      internalID: -3147654496591440707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_32
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e338b12894941a90800000000000000
+      internalID: -7344081711212776471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61a49cec62f2bd3e0800000000000000
+      internalID: -2027975363475715562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21399852a1b23ac0800000000000000
+      internalID: -3876841018383322837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_35
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abea659e998a530a0800000000000000
+      internalID: -6902425474877182278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_36
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d89a0152170ad860800000000000000
+      internalID: 7555359100117883097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_37
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 985cf390195c639c0800000000000000
+      internalID: -3947750796627556983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_38
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 099d305afcaa52800800000000000000
+      internalID: 587063135245162896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_39
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef4d6304379735a10800000000000000
+      internalID: 1896993403958646014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_40
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2cf642c86fd78c30800000000000000
+      internalID: 4361700405160639532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_41
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5aecebcb17d31e0800000000000000
+      internalID: -2216490386127411780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_42
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b489109046b9deb0800000000000000
+      internalID: -4694520748145277773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_43
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58d0b984b1fd58890800000000000000
+      internalID: -7456308299766755963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_44
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e21dd63a423657a60800000000000000
+      internalID: 7671146549307363630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_45
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b7e050bd3b25680800000000000000
+      internalID: -8767747771272889471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_46
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 475c030aaa78e7020800000000000000
+      internalID: 2341458023180977524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_47
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 151
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30eb3ff63c01c8a0800000000000000
+      internalID: -6286730174482620353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_48
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f40f2f82f1cde90800000000000000
+      internalID: -6999685460105605254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_49
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c328eaf2eef82abb0800000000000000
+      internalID: -4926216789224947140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_50
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0850968f861d8cdd0800000000000000
+      internalID: -2465490547210910336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_51
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1699586f5229ad0800000000000000
+      internalID: -2697051486107901474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_52
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38052e384eeb2c20800000000000000
+      internalID: 3182899555715057722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_53
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 126
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bfead579a647f280800000000000000
+      internalID: -9009654835890688079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_54
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3486474aec32e8730800000000000000
+      internalID: 4003176489208277059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_55
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e4dabb16ff90130800000000000000
+      internalID: 3533636177874472454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_56
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2913a08bcd6c3960800000000000000
+      internalID: 7583056593389033771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_57
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7aae4c167206350800000000000000
+      internalID: 6007845203781265403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_58
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f563ee8e907a1f280800000000000000
+      internalID: -9011237718387181985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_59
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0b12f40d8520ed0800000000000000
+      internalID: -2449297595632078617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_60
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfecaf981607aa750800000000000000
+      internalID: 6316984991569596155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_61
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083ae395533bc7440800000000000000
+      internalID: 4935016333403136896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_62
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953cac8707d675c20800000000000000
+      internalID: 3195142790472975193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_63
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b32130c38d381bb0800000000000000
+      internalID: -4965150953101515848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_64
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff82733903ef0aaf0800000000000000
+      internalID: -387030083372111617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_65
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 76
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be8c13f27db4362d0800000000000000
+      internalID: -3286699915468486421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_66
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24074f80d756049c0800000000000000
+      internalID: -3945041685880999870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_67
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d85e3a5211c46c0800000000000000
+      internalID: -4157929502608618113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_68
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c50d09e93fd16090800000000000000
+      internalID: -8042902019690920503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_69
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e53090751df4cf0800000000000000
+      internalID: -265763681247994349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_70
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20dd6bbe230f28b60800000000000000
+      internalID: 7747018410524335362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_71
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b06265e9e6142b0800000000000000
+      internalID: -5602074835142964409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_72
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca30336c22bf0f90800000000000000
+      internalID: -6985168593315939648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_73
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75201560758a84a80800000000000000
+      internalID: -8482344806430735785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_74
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571f90560bb841750800000000000000
+      internalID: 6274793770559598965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_75
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0401f299ef7920610800000000000000
+      internalID: 1585997138535321664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_76
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c95c101efac68920800000000000000
+      internalID: 2992302194975070665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_77
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 26
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcb4e7679b6f706b0800000000000000
+      internalID: -5330020357552321589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f862fbde860d53050800000000000000
+      internalID: 5779754845883803279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_79
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc6a217267fef9b0800000000000000
+      internalID: -5044322530430915383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_80
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1189e045ad0596f90800000000000000
+      internalID: -6959942850481055727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_81
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f0f89496643a050800000000000000
+      internalID: 5810565362257694513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_82
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cca00074df4b1a400800000000000000
+      internalID: 333746847313038028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_83
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 062bf6079577b89b0800000000000000
+      internalID: -5076832928907939232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_84
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8225fd2d16a130630800000000000000
+      internalID: 3891983510430241320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_85
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4929d7f4f2bcb130800000000000000
+      internalID: 3583936168680040780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_86
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35ad95b2c5bf138f0800000000000000
+      internalID: -562392105161729453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_87
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d72486216b023e50800000000000000
+      internalID: 6787500100286687185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_88
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9793eabf17f39bf90800000000000000
+      internalID: -6937443992201184903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_89
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 176
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ae5f7b13159fb4c0800000000000000
+      internalID: -4269530012425691479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_90
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24abc4a628749eb20800000000000000
+      internalID: 3164138838659217986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_91
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d08e32a1560e85b0800000000000000
+      internalID: -5364343158467559209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_92
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 788d201b686562430800000000000000
+      internalID: 3757786075582617735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_93
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 870e7f4e65ca4fe10800000000000000
+      internalID: 2230597204663853176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_94
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df2147457f47dcd0800000000000000
+      internalID: -2533468900247392296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_95
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa822168456fdfe0800000000000000
+      internalID: -1162098817296594263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modulas_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 201
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09ac84df2de79d40800000000000000
+      internalID: 5591198252088994059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Modulas_0: 6758854398591915360
+      Modulas_1: 4211065365324127356
+      Modulas_10: -8115384170213869506
+      Modulas_11: 5759273032523267841
+      Modulas_12: 7496483734380707681
+      Modulas_13: -8641623055692914837
+      Modulas_14: -5825944297151511694
+      Modulas_15: 6620547083845811928
+      Modulas_16: 2495190412232673027
+      Modulas_17: 4244167139381170431
+      Modulas_18: -6853984363911874538
+      Modulas_19: 2545695769039041734
+      Modulas_2: -6644556464896919635
+      Modulas_20: -2986542305211273362
+      Modulas_21: 1683192203325021238
+      Modulas_22: -225892001142014658
+      Modulas_23: -8106133203565678152
+      Modulas_24: -2587515511804247564
+      Modulas_25: 4729934368453200152
+      Modulas_26: 7181743542883719911
+      Modulas_27: -6626688340533118503
+      Modulas_28: 5016275570971290619
+      Modulas_29: 3121769139708340284
+      Modulas_3: 1802297219522750923
+      Modulas_30: 3311838602617596883
+      Modulas_31: -3147654496591440707
+      Modulas_32: -7344081711212776471
+      Modulas_33: -2027975363475715562
+      Modulas_34: -3876841018383322837
+      Modulas_35: -6902425474877182278
+      Modulas_36: 7555359100117883097
+      Modulas_37: -3947750796627556983
+      Modulas_38: 587063135245162896
+      Modulas_39: 1896993403958646014
+      Modulas_4: 2479076137170739074
+      Modulas_40: 4361700405160639532
+      Modulas_41: -2216490386127411780
+      Modulas_42: -4694520748145277773
+      Modulas_43: -7456308299766755963
+      Modulas_44: 7671146549307363630
+      Modulas_45: -8767747771272889471
+      Modulas_46: 2341458023180977524
+      Modulas_47: -6286730174482620353
+      Modulas_48: -6999685460105605254
+      Modulas_49: -4926216789224947140
+      Modulas_5: -7228365511018803363
+      Modulas_50: -2465490547210910336
+      Modulas_51: -2697051486107901474
+      Modulas_52: 3182899555715057722
+      Modulas_53: -9009654835890688079
+      Modulas_54: 4003176489208277059
+      Modulas_55: 3533636177874472454
+      Modulas_56: 7583056593389033771
+      Modulas_57: 6007845203781265403
+      Modulas_58: -9011237718387181985
+      Modulas_59: -2449297595632078617
+      Modulas_6: -5986465274598063849
+      Modulas_60: 6316984991569596155
+      Modulas_61: 4935016333403136896
+      Modulas_62: 3195142790472975193
+      Modulas_63: -4965150953101515848
+      Modulas_64: -387030083372111617
+      Modulas_65: -3286699915468486421
+      Modulas_66: -3945041685880999870
+      Modulas_67: -4157929502608618113
+      Modulas_68: -8042902019690920503
+      Modulas_69: -265763681247994349
+      Modulas_7: -6053649782100523167
+      Modulas_70: 7747018410524335362
+      Modulas_71: -5602074835142964409
+      Modulas_72: -6985168593315939648
+      Modulas_73: -8482344806430735785
+      Modulas_74: 6274793770559598965
+      Modulas_75: 1585997138535321664
+      Modulas_76: 2992302194975070665
+      Modulas_77: -5330020357552321589
+      Modulas_78: 5779754845883803279
+      Modulas_79: -5044322530430915383
+      Modulas_8: -3790294416105722194
+      Modulas_80: -6959942850481055727
+      Modulas_81: 5810565362257694513
+      Modulas_82: 333746847313038028
+      Modulas_83: -5076832928907939232
+      Modulas_84: 3891983510430241320
+      Modulas_85: 3583936168680040780
+      Modulas_86: -562392105161729453
+      Modulas_87: 6787500100286687185
+      Modulas_88: -6937443992201184903
+      Modulas_89: -4269530012425691479
+      Modulas_9: -5874924470837345246
+      Modulas_90: 3164138838659217986
+      Modulas_91: -5364343158467559209
+      Modulas_92: 3757786075582617735
+      Modulas_93: 2230597204663853176
+      Modulas_94: -2533468900247392296
+      Modulas_95: -1162098817296594263
+      Modulas_96: 5591198252088994059
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

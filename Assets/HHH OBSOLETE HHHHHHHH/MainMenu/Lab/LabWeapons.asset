@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b742e930586004ea96dbc7cee1d43d, type: 3}
+  m_Name: LabWeapons
+  m_EditorClassIdentifier: 
+  _blueprints:
+  - inDevelop: 0
+    handingID: 601
+    requirementsID: []
+    cosPrice: 0
+    posPrice: 0
+    sprite: {fileID: 21300000, guid: d06a930eb7626f2499d0ce4248e7856c, type: 3}
+    localizationID: 0
+  - inDevelop: 0
+    handingID: 602
+    requirementsID: []
+    cosPrice: 150
+    posPrice: 0
+    sprite: {fileID: 21300000, guid: 50cf45674e60d704e865e4ac7a560105, type: 3}
+    localizationID: 1
+  - inDevelop: 0
+    handingID: 603
+    requirementsID:
+    - _UID: 622
+      _amount: 0
+    cosPrice: 150
+    posPrice: 0
+    sprite: {fileID: 21300000, guid: 838b8f0d3e85e7845933d9cce23d88a5, type: 3}
+    localizationID: 3
+  - inDevelop: 0
+    handingID: 604
+    requirementsID:
+    - _UID: 21
+      _amount: 2
+    cosPrice: 250
+    posPrice: 0
+    sprite: {fileID: 21300000, guid: 12a84ba552f33f34d95121aed4f1408d, type: 3}
+    localizationID: 7
+  - inDevelop: 0
+    handingID: 606
+    requirementsID:
+    - _UID: 666
+      _amount: 0
+    cosPrice: 666
+    posPrice: 13
+    sprite: {fileID: 21300000, guid: ef0511a13324090459b1f2bf3bc42a4a, type: 3}
+    localizationID: 8

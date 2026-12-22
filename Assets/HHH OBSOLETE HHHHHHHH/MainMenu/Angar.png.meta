@@ -1,0 +1,800 @@
+fileFormatVersion: 2
+guid: b829e3d51f7232c42b8429f3d708d824
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5406737827980274024
+    second: Angar_0
+  - first:
+      213: -3975625545865135740
+    second: Angar_1
+  - first:
+      213: 8209380045960735173
+    second: Angar_2
+  - first:
+      213: -1322469603994264839
+    second: Angar_3
+  - first:
+      213: 6497344672769789388
+    second: Angar_4
+  - first:
+      213: 6982100264143426722
+    second: Angar_5
+  - first:
+      213: -7220615973881021912
+    second: Angar_6
+  - first:
+      213: -7878686372682496307
+    second: Angar_7
+  - first:
+      213: 7466074178090948381
+    second: Angar_8
+  - first:
+      213: 6881424348197048107
+    second: Angar_9
+  - first:
+      213: 8420180825251520317
+    second: Angar_10
+  - first:
+      213: -5058414625190862763
+    second: Angar_11
+  - first:
+      213: 2700236729600030550
+    second: Angar_12
+  - first:
+      213: -2432538518113801044
+    second: Angar_1
+  - first:
+      213: 8406914246064859905
+    second: Angar_2
+  - first:
+      213: -4255705871488115858
+    second: Angar_3
+  - first:
+      213: -8998633390676036755
+    second: Angar_4
+  - first:
+      213: -8102685114654771826
+    second: Angar_5
+  - first:
+      213: 5588649389643681853
+    second: Angar_6
+  - first:
+      213: 7271028282269557404
+    second: Angar_7
+  - first:
+      213: -6782498871900923872
+    second: Angar_8
+  - first:
+      213: 2200653523320001310
+    second: Angar_9
+  - first:
+      213: -2908563447584828811
+    second: Angar_10
+  - first:
+      213: 6063822619609936806
+    second: Angar_11
+  - first:
+      213: -623859496033481858
+    second: Angar_13
+  - first:
+      213: -7921517150186868476
+    second: Angar_14
+  - first:
+      213: -3702401792256998472
+    second: Angar_15
+  - first:
+      213: -8335213089741392711
+    second: Angar_16
+  - first:
+      213: -6778847904533352905
+    second: Angar_17
+  - first:
+      213: -38266818307309302
+    second: Angar_18
+  - first:
+      213: -8506856715788843106
+    second: Angar_19
+  - first:
+      213: -4989592576991595369
+    second: Angar_20
+  - first:
+      213: -3917924658997355086
+    second: Angar_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Angar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8969191779867f4b0800000000000000
+      internalID: -5406737827980274024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 59
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac2f5d1b13ed3ed0800000000000000
+      internalID: -3975625545865135740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_2
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 342
+        width: 59
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10beddd07fb5ba470800000000000000
+      internalID: 8209380045960735173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 426
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6b186dbe02b0f4c0800000000000000
+      internalID: -1322469603994264839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_4
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 426
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6339c4ab9e6e1380800000000000000
+      internalID: 6497344672769789388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_5
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 430
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e85382e61da7d8f80800000000000000
+      internalID: 6982100264143426722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_6
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 416
+        width: 13
+        height: 13
+      alignment: 9
+      pivot: {x: 0.6553638, y: 0.3477431}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d305aeb820fde8d40800000000000000
+      internalID: -7220615973881021912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_7
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 416
+        width: 13
+        height: 13
+      alignment: 9
+      pivot: {x: 0.344635, y: 0.3477431}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92ee7cf2b1e7e460800000000000000
+      internalID: -7878686372682496307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 416
+        width: 13
+        height: 13
+      alignment: 9
+      pivot: {x: 0.35085005, y: 0.655365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0289bd21639bfd1a0800000000000000
+      internalID: 7466074178090948381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 416
+        width: 13
+        height: 13
+      alignment: 9
+      pivot: {x: 0.6522569, y: 0.64604306}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e13533b48ba4a8e10800000000000000
+      internalID: 6881424348197048107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_10
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 344
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 572550464f4b2a7d0800000000000000
+      internalID: 8420180825251520317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_11
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 380
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a334d68b86072450800000000000000
+      internalID: -5058414625190862763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_12
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 380
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657b545cffa297520800000000000000
+      internalID: 2700236729600030550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_13
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 442
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5319805, y: 0.28071022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b8b2df71b9757f0800000000000000
+      internalID: -623859496033481858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 442
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.46913433, y: 0.28222084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40172f43f1e111290800000000000000
+      internalID: -7921517150186868476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_15
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 442
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.46753597, y: 0.7200432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b380c4af2d6e9cc0800000000000000
+      internalID: -3702401792256998472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 399
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.53095055, y: 0.71806526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b437c25bdf535c80800000000000000
+      internalID: -8335213089741392711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_17
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 368
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73e63e72fb1bce1a0800000000000000
+      internalID: -6778847904533352905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 459
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a01cb10188c087ff0800000000000000
+      internalID: -38266818307309302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 353
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e97824463e291f980800000000000000
+      internalID: -8506856715788843106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_20
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 362
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7947d7abcf761cab0800000000000000
+      internalID: -4989592576991595369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angar_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 344
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd18bbd74cb0a9c0800000000000000
+      internalID: -3917924658997355086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Angar_0: -5406737827980274024
+      Angar_1: -3975625545865135740
+      Angar_10: 8420180825251520317
+      Angar_11: -5058414625190862763
+      Angar_12: 2700236729600030550
+      Angar_13: -623859496033481858
+      Angar_14: -7921517150186868476
+      Angar_15: -3702401792256998472
+      Angar_16: -8335213089741392711
+      Angar_17: -6778847904533352905
+      Angar_18: -38266818307309302
+      Angar_19: -8506856715788843106
+      Angar_2: 8209380045960735173
+      Angar_20: -4989592576991595369
+      Angar_21: -3917924658997355086
+      Angar_3: -1322469603994264839
+      Angar_4: 6497344672769789388
+      Angar_5: 6982100264143426722
+      Angar_6: -7220615973881021912
+      Angar_7: -7878686372682496307
+      Angar_8: 7466074178090948381
+      Angar_9: 6881424348197048107
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

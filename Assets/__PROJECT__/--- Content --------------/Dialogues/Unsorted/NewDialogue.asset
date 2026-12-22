@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63d44341cfa7d8b4fbaa9dae48547b87, type: 3}
+  m_Name: NewDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  id: debug_dialogue
+  developmentName: "\u0414\u0418\u0410\u041B\u041E\u0413"
+  dialogueSteps:
+  - avatarExits: []
+    avatarEntrances:
+    - {fileID: 5726136209931458863, guid: 0ab2bedab3572d84b821b7384ae9721e, type: 3}
+    avatarPresetSteps:
+    - avatarKey: Taro-CNS
+      presetKey: default
+    avatarSteps: []
+    hasMessage: 1
+    messageData:
+      orientation: 0
+      styleColor: {r: 0.9851563, g: 1, b: 0.2980392, a: 1}
+      speakerName: "\u042F"
+      message: "\u0422\u0430\u043A, \u0434\u0443\u043C\u0430\u0439 \u041F\u0438\u0442\u0435\u0440
+        \u041F\u0430\u0440\u043A\u0435\u0440 - \u0414\u0423\u041C\u0410\u0419!"
+      printSpeed: 48
+    hasAnimation: 1
+    animationData: {fileID: 11400000, guid: 0f0283f7d5b1b064da5527a5888f18e9, type: 2}
+    unskippableTime: 0
+    customScriptedObjects: []
+  - avatarExits: []
+    avatarEntrances: []
+    avatarPresetSteps: []
+    avatarSteps: []
+    hasMessage: 1
+    messageData:
+      orientation: 0
+      styleColor: {r: 0.9851563, g: 1, b: 0.2980392, a: 1}
+      speakerName: "\u042F"
+      message: "\u0415\u0441\u043B\u0438 \u0417\u0435\u043C\u043B\u044F \u0432\u0434\u0440\u0443\u0433
+        \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0441\u044F, \u0441
+        \u043A\u0430\u043A\u043E\u0439 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C\u044E
+        \u044F \u043F\u043E\u043B\u0435\u0447\u0443 \u0432 \u0441\u0442\u0435\u043D\u0443?"
+      printSpeed: 48
+    hasAnimation: 0
+    animationData: {fileID: 11400000, guid: 0f0283f7d5b1b064da5527a5888f18e9, type: 2}
+    unskippableTime: 0
+    customScriptedObjects: []
+  - avatarExits: []
+    avatarEntrances:
+    - {fileID: 1494758047833198016, guid: bbd9f2de6adb00f4eb47f061137ef9d7, type: 3}
+    avatarPresetSteps:
+    - avatarKey: Taro-Diya
+      presetKey: default
+    avatarSteps:
+    - avatarKey: Taro-CNS
+      featureKey: Mnemodeck
+      featureTypeKey: idle-active
+    hasMessage: 1
+    messageData:
+      orientation: 0
+      styleColor: {r: 0.4975817, g: 0.21960782, b: 0.81960785, a: 1}
+      speakerName: "\u041C\u041D\u0415\u041C\u041E\u0418\u041D\u0422\u0415\u0420\u0424\u0415\u0419\u0421"
+      message: "\u041D\u0430 \u044D\u043A\u0432\u0430\u0442\u043E\u0440\u0435 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C
+        \u0432\u0440\u0430\u0449\u0435\u043D\u0438\u044F \u0417\u0435\u043C\u043B\u0438
+        \u043E\u043A\u043E\u043B\u043E 1670 \u043A\u043C/\u0447. \u0422\u043E \u0435\u0441\u0442\u044C
+        \u043F\u0440\u0438 \u043C\u0433\u043D\u043E\u0432\u0435\u043D\u043D\u043E\u0439
+        \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0435 \u0442\u044B \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0448\u044C
+        \u0434\u0432\u0438\u0436\u0435\u043D\u0438\u0435 \u043F\u0440\u0438\u043C\u0435\u0440\u043D\u043E
+        \u0441\u043E \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C\u044E 464 \u043C/\u0441.
+        \u0421\u0442\u0435\u043D\u0430 \u043F\u0440\u043E\u0438\u0433\u0440\u0430\u043B\u0430."
+      printSpeed: 99
+    hasAnimation: 0
+    animationData: {fileID: 0}
+    unskippableTime: 0
+    customScriptedObjects: []
+  - avatarExits: []
+    avatarEntrances: []
+    avatarPresetSteps: []
+    avatarSteps:
+    - avatarKey: Taro-CNS
+      featureKey: Mnemodeck
+      featureTypeKey: idle-inactive
+    - avatarKey: Taro-Diya
+      featureKey: TaroHead
+      featureTypeKey: forward-speak
+    hasMessage: 1
+    messageData:
+      orientation: 0
+      styleColor: {r: 0.9843138, g: 1, b: 0.29803923, a: 1}
+      speakerName: "\u0422\u0410\u0420\u041E"
+      message: "\u0414\u0438\u044F, \u0442\u044B \u043A\u043E\u0433\u0434\u0430-\u043D\u0438\u0431\u0443\u0434\u044C
+        \u0437\u0430\u0434\u0443\u043C\u044B\u0432\u0430\u043B\u0430\u0441\u044C..."
+      printSpeed: 24
+    hasAnimation: 1
+    animationData: {fileID: 11400000, guid: f3432bbd67f679a4fb7578e276006965, type: 2}
+    unskippableTime: 0
+    customScriptedObjects: []
+  - avatarExits: []
+    avatarEntrances: []
+    avatarPresetSteps: []
+    avatarSteps: []
+    hasMessage: 1
+    messageData:
+      orientation: 0
+      styleColor: {r: 0.9843138, g: 1, b: 0.29803923, a: 1}
+      speakerName: "\u042F"
+      message: "\u0421\u0422\u041E\u042F\u0422\u042C! \u0422\u044B \u0441\u043E\u0431\u0440\u0430\u043B\u0441\u044F
+        \u043F\u0440\u043E\u0433\u043E\u0432\u043E\u0440\u0438\u0442\u044C \u044D\u0442\u043E
+        \u0432\u0441\u043B\u0443\u0445? \u041E\u043D\u0430 \u0432\u0435\u0434\u044C
+        \u043D\u0438\u043A\u043E\u0433\u0434\u0430 \u0434\u0430\u0436\u0435 \u043D\u0430
+        \u0417\u0435\u043C\u043B\u0435 \u043D\u0435 \u0431\u044B\u043B\u0430."
+      printSpeed: 48
+    hasAnimation: 1
+    animationData: {fileID: 11400000, guid: 512ef4a1a441d1e4e8f7fd8a57b14634, type: 2}
+    unskippableTime: 0
+    customScriptedObjects: []
+  - avatarExits: []
+    avatarEntrances: []
+    avatarPresetSteps: []
+    avatarSteps:
+    - avatarKey: Taro-Diya
+      featureKey: TaroHead
+      featureTypeKey: forward-silent
+    - avatarKey: Taro-Diya
+      featureKey: DiyaHead
+      featureTypeKey: look-speak
+    hasMessage: 1
+    messageData:
+      orientation: 0
+      styleColor: {r: 0.18405126, g: 0.8301887, b: 0.25235292, a: 1}
+      speakerName: "\u0414\u0418\u042F"
+      message: "\u0422\u0430\u0440\u043E, \u0442\u044B \u0442\u0430\u043A \u0433\u0440\u043E\u043C\u043A\u043E
+        \u0440\u0430\u0437\u043C\u044B\u0448\u043B\u044F\u0435\u0448\u044C, \u0447\u0442\u043E
+        \u044F \u043F\u043E\u0447\u0442\u0438 \u0432\u0441\u0451 \u0440\u0430\u0441\u0441\u043B\u044B\u0448\u0430\u043B\u0430.
+        \u041D\u0435\u0442 - \u043D\u0435 \u0437\u0430\u0434\u0443\u043C\u044B\u0432\u0430\u043B\u0430\u0441\u044C."
+      printSpeed: 24
+    hasAnimation: 1
+    animationData: {fileID: 11400000, guid: f3432bbd67f679a4fb7578e276006965, type: 2}
+    unskippableTime: 0
+    customScriptedObjects: []
+  hasExitAnimation: 1
+  exitAnimationData: {fileID: 11400000, guid: 60c00c3c5dcbcd140ba624a2231c16d3, type: 2}

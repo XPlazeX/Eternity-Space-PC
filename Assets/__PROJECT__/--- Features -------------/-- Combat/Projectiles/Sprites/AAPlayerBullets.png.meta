@@ -1,0 +1,3679 @@
+fileFormatVersion: 2
+guid: d393de212b6e36d428fe29708de66cca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1826435522382185477
+    second: PlayerBullets_0
+  - first:
+      213: -3510300615731403005
+    second: PlayerBullets_1
+  - first:
+      213: 3363345518852339943
+    second: PlayerBullets_2
+  - first:
+      213: 5370770742446766670
+    second: PlayerBullets_3
+  - first:
+      213: -1671483015453375206
+    second: PlayerBullets_4
+  - first:
+      213: -5945476533142621309
+    second: PlayerBullets_5
+  - first:
+      213: -3131782035735570187
+    second: PlayerBullets_6
+  - first:
+      213: 5758088807569485493
+    second: PlayerBullets_7
+  - first:
+      213: 6159704369741753002
+    second: PlayerBullets_8
+  - first:
+      213: -303499761090423102
+    second: PlayerBullets_9
+  - first:
+      213: 6010871950872164128
+    second: PlayerBullets_10
+  - first:
+      213: -2995774086582949444
+    second: PlayerBullets_11
+  - first:
+      213: 8293188371459095782
+    second: PlayerBullets_12
+  - first:
+      213: 1686476825304976061
+    second: PlayerBullets_13
+  - first:
+      213: 6804819354999865064
+    second: PlayerBullets_14
+  - first:
+      213: -8154041959616294076
+    second: PlayerBullets_15
+  - first:
+      213: -7179430612574729365
+    second: PlayerBullets_16
+  - first:
+      213: 2189804431629364962
+    second: PlayerBullets_17
+  - first:
+      213: -1767888415817056042
+    second: PlayerBullets_18
+  - first:
+      213: -5080930665037626637
+    second: PlayerBullets_19
+  - first:
+      213: -2486558621168741503
+    second: PlayerBullets_20
+  - first:
+      213: -2247554775449858254
+    second: PlayerBullets_21
+  - first:
+      213: 620470172823412708
+    second: PlayerBullets_22
+  - first:
+      213: -5716888005892333214
+    second: PlayerBullets_23
+  - first:
+      213: 319291640182863871
+    second: PlayerBullets_24
+  - first:
+      213: 7868632440542371284
+    second: PlayerBullets_25
+  - first:
+      213: -4144223734739582692
+    second: PlayerBullets_26
+  - first:
+      213: 5270420570821549803
+    second: PlayerBullets_27
+  - first:
+      213: 3498932556638027582
+    second: PlayerBullets_28
+  - first:
+      213: -6779566479796805101
+    second: PlayerBullets_29
+  - first:
+      213: 6913779304127118374
+    second: PlayerBullets_30
+  - first:
+      213: 8183695748963113868
+    second: PlayerBullets_31
+  - first:
+      213: -6167178027455379812
+    second: PlayerBullets_32
+  - first:
+      213: -7817160570585179408
+    second: PlayerBullets_33
+  - first:
+      213: 7408562092454530534
+    second: PlayerBullets_34
+  - first:
+      213: -7016535320670112604
+    second: PlayerBullets_35
+  - first:
+      213: -4184257748611940712
+    second: PlayerBullets_36
+  - first:
+      213: 7108665376503368371
+    second: PlayerBullets_37
+  - first:
+      213: -7986890154115562309
+    second: PlayerBullets_38
+  - first:
+      213: 1704938821152368465
+    second: PlayerBullets_39
+  - first:
+      213: -7021636285711633972
+    second: PlayerBullets_40
+  - first:
+      213: 2382334766270553903
+    second: PlayerBullets_41
+  - first:
+      213: 7729725887105177850
+    second: PlayerBullets_42
+  - first:
+      213: -528170701810699240
+    second: PlayerBullets_43
+  - first:
+      213: 6039179679424442254
+    second: PlayerBullets_44
+  - first:
+      213: 6973268028503662328
+    second: PlayerBullets_45
+  - first:
+      213: -4836353995960356697
+    second: PlayerBullets_46
+  - first:
+      213: -7056456611624016965
+    second: PlayerBullets_47
+  - first:
+      213: 4280315647701391714
+    second: PlayerBullets_48
+  - first:
+      213: 465368010248421400
+    second: PlayerBullets_49
+  - first:
+      213: 6853764827812559003
+    second: PlayerBullets_50
+  - first:
+      213: -2845557120398334266
+    second: PlayerBullets_51
+  - first:
+      213: -9173373305793755624
+    second: PlayerBullets_52
+  - first:
+      213: -833030494703990022
+    second: PlayerBullets_53
+  - first:
+      213: -6374804329175846580
+    second: PlayerBullets_54
+  - first:
+      213: 5159449367349762755
+    second: PlayerBullets_55
+  - first:
+      213: 2817000455228522909
+    second: PlayerBullets_56
+  - first:
+      213: -5264101285616303219
+    second: PlayerBullets_57
+  - first:
+      213: 7589926982368813320
+    second: PlayerBullets_58
+  - first:
+      213: -5320372226550610298
+    second: PlayerBullets_59
+  - first:
+      213: 2342844986754249883
+    second: PlayerBullets_60
+  - first:
+      213: 3329509891835390933
+    second: PlayerBullets_61
+  - first:
+      213: -4807241662263093401
+    second: PlayerBullets_62
+  - first:
+      213: -6946234170242055150
+    second: PlayerBullets_63
+  - first:
+      213: -1789150367687122856
+    second: PlayerBullets_64
+  - first:
+      213: 8081391251466783212
+    second: PlayerBullets_65
+  - first:
+      213: 7600007735367537659
+    second: PlayerBullets_66
+  - first:
+      213: 3382441986246782357
+    second: PlayerBullets_67
+  - first:
+      213: 5466566212430925108
+    second: PlayerBullets_68
+  - first:
+      213: -1974563045889328323
+    second: PlayerBullets_69
+  - first:
+      213: -2848530409385538678
+    second: PlayerBullets_70
+  - first:
+      213: 564198555695656770
+    second: PlayerBullets_71
+  - first:
+      213: -4178808081704344651
+    second: PlayerBullets_72
+  - first:
+      213: -3645056644868414674
+    second: PlayerBullets_73
+  - first:
+      213: 1406888568777770341
+    second: PlayerBullets_74
+  - first:
+      213: -2438988793599055897
+    second: PlayerBullets_75
+  - first:
+      213: 6571088390622486567
+    second: PlayerBullets_76
+  - first:
+      213: -4866290417346445778
+    second: PlayerBullets_77
+  - first:
+      213: -9158008458055328054
+    second: PlayerBullets_78
+  - first:
+      213: 1627538879573031281
+    second: PlayerBullets_79
+  - first:
+      213: 1396524887257148675
+    second: PlayerBullets_80
+  - first:
+      213: -7281471451726075801
+    second: PlayerBullets_81
+  - first:
+      213: -723764231724983501
+    second: PlayerBullets_82
+  - first:
+      213: 8357340114267305309
+    second: PlayerBullets_83
+  - first:
+      213: -1142230451307759787
+    second: PlayerBullets_84
+  - first:
+      213: -8058561899436898952
+    second: PlayerBullets_85
+  - first:
+      213: -7835462613242932116
+    second: PlayerBullets_86
+  - first:
+      213: -121328800066846352
+    second: PlayerBullets_87
+  - first:
+      213: -3871129146719049736
+    second: PlayerBullets_88
+  - first:
+      213: 1553416886050655514
+    second: PlayerBullets_89
+  - first:
+      213: -7933208265492870503
+    second: PlayerBullets_90
+  - first:
+      213: 1988731713552860745
+    second: PlayerBullets_91
+  - first:
+      213: -1205162267192522911
+    second: PlayerBullets_92
+  - first:
+      213: -4276406732309491396
+    second: PlayerBullets_93
+  - first:
+      213: 6155155512619079169
+    second: PlayerBullets_94
+  - first:
+      213: 7904308622247460604
+    second: PlayerBullets_95
+  - first:
+      213: 208410184016294549
+    second: PlayerBullets_96
+  - first:
+      213: 4424744828958238558
+    second: PlayerBullets_97
+  - first:
+      213: -5965089192085092956
+    second: PlayerBullets_98
+  - first:
+      213: -5910863242871853722
+    second: PlayerBullets_99
+  - first:
+      213: 2085426329873472172
+    second: PlayerBullets_100
+  - first:
+      213: 571974552004612012
+    second: PlayerBullets_101
+  - first:
+      213: 7815590021801867920
+    second: PlayerBullets_102
+  - first:
+      213: -1353094969043184607
+    second: PlayerBullets_103
+  - first:
+      213: -8262998772027769969
+    second: PlayerBullets_104
+  - first:
+      213: -7430433049777572622
+    second: PlayerBullets_105
+  - first:
+      213: 5039056771444878385
+    second: PlayerBullets_106
+  - first:
+      213: 3080800617117550146
+    second: PlayerBullets_107
+  - first:
+      213: -172836562607099855
+    second: PlayerBullets_108
+  - first:
+      213: 8644997364660020676
+    second: PlayerBullets_109
+  - first:
+      213: 1929423460433841643
+    second: PlayerBullets_110
+  - first:
+      213: -7325647718391527695
+    second: PlayerBullets_111
+  - first:
+      213: -7274521858496642960
+    second: PlayerBullets_112
+  - first:
+      213: -3272103051075161603
+    second: AAPlayerBullets_0
+  - first:
+      213: -4973433786314938767
+    second: AAPlayerBullets_1
+  - first:
+      213: 220803674136563859
+    second: AAPlayerBullets_2
+  - first:
+      213: -7386367638697506495
+    second: AAPlayerBullets_3
+  - first:
+      213: 5269322578367909024
+    second: AAPlayerBullets_4
+  - first:
+      213: 7079783492482624177
+    second: AAPlayerBullets_5
+  - first:
+      213: -7003454618015257034
+    second: AAPlayerBullets_6
+  - first:
+      213: -4983711983143594322
+    second: AAPlayerBullets_7
+  - first:
+      213: -4361888641402834428
+    second: AAPlayerBullets_8
+  - first:
+      213: -2147419943287908874
+    second: AAPlayerBullets_9
+  - first:
+      213: 2279827377554021636
+    second: AAPlayerBullets_10
+  - first:
+      213: 1972913450238036978
+    second: AAPlayerBullets_11
+  - first:
+      213: 4372133752404512401
+    second: AAPlayerBullets_12
+  - first:
+      213: 1722020306001516597
+    second: AAPlayerBullets_13
+  - first:
+      213: -517052421768206030
+    second: AAPlayerBullets_14
+  - first:
+      213: -1682410388312240601
+    second: AAPlayerBullets_15
+  - first:
+      213: 6958450279259611448
+    second: AAPlayerBullets_16
+  - first:
+      213: -2484467203802080090
+    second: AAPlayerBullets_17
+  - first:
+      213: 3348075533390849137
+    second: AAPlayerBullets_18
+  - first:
+      213: 7978691638195587105
+    second: AAPlayerBullets_19
+  - first:
+      213: -3557357476106467092
+    second: AAPlayerBullets_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerBullets_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 93
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 504ceb44e6dc85910800000000000000
+      internalID: 1826435522382185477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_1
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 94
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 307ae783038e84fc0800000000000000
+      internalID: -3510300615731403005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_2
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 94
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8781cfde00dae20800000000000000
+      internalID: 3363345518852339943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 97
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ab991e88fc88a40800000000000000
+      internalID: 5370770742446766670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 92
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a158dc7ad03bdc8e0800000000000000
+      internalID: -1671483015453375206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_5
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 96
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383fc95f79c6d7da0800000000000000
+      internalID: -5945476533142621309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 97
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f81806d4dca984d0800000000000000
+      internalID: -3131782035735570187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_7
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 97
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bee4584347d8ef40800000000000000
+      internalID: 5758088807569485493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_8
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 103
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaae0ef1d7aab7550800000000000000
+      internalID: 6159704369741753002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_9
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 94
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c61ac64390c9cbf0800000000000000
+      internalID: -303499761090423102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_10
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 92
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 027381e3138ea6350800000000000000
+      internalID: 6010871950872164128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_11
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb927ed275fdc66d0800000000000000
+      internalID: -2995774086582949444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_12
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 82
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec383872e2571370800000000000000
+      internalID: 8293188371459095782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_13
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 101
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba4b3ebcb1976710800000000000000
+      internalID: 1686476825304976061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_14
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 102
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee387f56239f6e50800000000000000
+      internalID: 6804819354999865064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_15
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 101
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443d0792a0607de80800000000000000
+      internalID: -8154041959616294076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_16
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 87
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6b0be765e98d5c90800000000000000
+      internalID: -7179430612574729365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_17
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 71
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee28da478fb36e10800000000000000
+      internalID: 2189804431629364962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_18
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 88
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d042bc3ad23777e0800000000000000
+      internalID: -1767888415817056042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_19
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 84
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f20b06ea78ec79b0800000000000000
+      internalID: -5080930665037626637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_20
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 80
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1835d00cb18fd7dd0800000000000000
+      internalID: -2486558621168741503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_21
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 88
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f041cf6d41fc0e0800000000000000
+      internalID: -2247554775449858254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_22
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 89
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef5dd4b55a5c9800800000000000000
+      internalID: 620470172823412708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_23
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 86
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261a814e5a889a0b0800000000000000
+      internalID: -5716888005892333214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_24
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 93
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff7f9d81e0a5e6400800000000000000
+      internalID: 319291640182863871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_25
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 82
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd94aec38ff23d60800000000000000
+      internalID: 7868632440542371284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_26
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 78
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11ca156872cc76c0800000000000000
+      internalID: -4144223734739582692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 83
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beedab4d59b442940800000000000000
+      internalID: 5270420570821549803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_28
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 87
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f75734f94be8030800000000000000
+      internalID: 3498932556638027582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 86
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 312e090d4342ae1a0800000000000000
+      internalID: -6779566479796805101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_30
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 78
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62cb1f575ada2ff50800000000000000
+      internalID: 6913779304127118374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_31
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 76
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b12d2bce3529170800000000000000
+      internalID: 8183695748963113868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_32
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 83
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c968de65248c96aa0800000000000000
+      internalID: -6167178027455379812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_33
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 81
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa941ec0edd38390800000000000000
+      internalID: -7817160570585179408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_34
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ed4d2988ff70d660800000000000000
+      internalID: 7408562092454530534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_35
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 68
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a4f9711d4240ae90800000000000000
+      internalID: -7016535320670112604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_36
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 74
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89e3f4d2fb78ee5c0800000000000000
+      internalID: -4184257748611940712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_37
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 77
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba0a912f7d07a260800000000000000
+      internalID: 7108665376503368371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_38
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 77
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb480ef98bdd82190800000000000000
+      internalID: -7986890154115562309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_39
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 65
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1576f8e13d829a710800000000000000
+      internalID: 1704938821152368465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_40
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 65
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc13a2810032e8e90800000000000000
+      internalID: -7021636285711633972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 60
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2f9e9709d0cf0120800000000000000
+      internalID: 2382334766270553903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_42
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 61
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af89b009db0854b60800000000000000
+      internalID: 7729725887105177850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_43
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 74
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 814fdc98b8f8ba8f0800000000000000
+      internalID: -528170701810699240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_44
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 48
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8fe9d6ebe97fc350800000000000000
+      internalID: 6039179679424442254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 61
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe9c82735606c060800000000000000
+      internalID: 6973268028503662328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_46
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 63
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a0fdbe2aa1d1ecb0800000000000000
+      internalID: -4836353995960356697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_47
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 62
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3a133391e621e90800000000000000
+      internalID: -7056456611624016965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_48
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 69
+        width: 29
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26999cb476cb66b30800000000000000
+      internalID: 4280315647701391714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_49
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 56
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81000bc5db1557600800000000000000
+      internalID: 465368010248421400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_50
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 60
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9875df4cc67d1f50800000000000000
+      internalID: 6853764827812559003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_51
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 60
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c6e29a10ec8288d0800000000000000
+      internalID: -2845557120398334266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_52
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 47
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816cc1cb491a1b080800000000000000
+      internalID: -9173373305793755624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_53
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 52
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afac91cbd2b7074f0800000000000000
+      internalID: -833030494703990022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_54
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 56
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41f9dedc352887a0800000000000000
+      internalID: -6374804329175846580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_55
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 61
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca1f791ddb0a9740800000000000000
+      internalID: 5159449367349762755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_56
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 56
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91820a2dfef71720800000000000000
+      internalID: 2817000455228522909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_57
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 51
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83c92965c722f6b0800000000000000
+      internalID: -5264101285616303219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_58
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 49
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801ee379066d45960800000000000000
+      internalID: 7589926982368813320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_59
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 50
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 686c89306ad3a26b0800000000000000
+      internalID: -5320372226550610298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_60
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 49
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b94ba4f3a15738020800000000000000
+      internalID: 2342844986754249883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_61
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 52
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db6ffa2b9bc43e20800000000000000
+      internalID: 3329509891835390933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_62
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 52
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76799539d2f394db0800000000000000
+      internalID: -4807241662263093401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214ca0c23d40a9f90800000000000000
+      internalID: -6946234170242055150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_64
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 51
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850ef3c4839ab27e0800000000000000
+      internalID: -1789150367687122856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_65
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 49
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce980a2b68ed62070800000000000000
+      internalID: 8081391251466783212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_66
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 48
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf39dccc4c6a87960800000000000000
+      internalID: 7600007735367537659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_67
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 53
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d2b97c019d0fe20800000000000000
+      internalID: 3382441986246782357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_68
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 47
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d0911d1052ddb40800000000000000
+      internalID: 5466566212430925108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_69
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 50
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b37271f51f894e0800000000000000
+      internalID: -1974563045889328323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_70
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 42
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b4da05facf778d0800000000000000
+      internalID: -2848530409385538678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_71
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 47
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f270fd89f64d700800000000000000
+      internalID: 564198555695656770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b32b71a034e106c0800000000000000
+      internalID: -4178808081704344651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_73
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 12
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23e0783b482a6dc0800000000000000
+      internalID: -3645056644868414674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_74
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 28
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5658e8403b5468310800000000000000
+      internalID: 1406888568777770341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_75
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 21
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e7ae525d98f62ed0800000000000000
+      internalID: -2438988793599055897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_76
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 32
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7202fbe7312313b50800000000000000
+      internalID: 6571088390622486567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_77
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 25
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2e7d2ce5a6777cb0800000000000000
+      internalID: -4866290417346445778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_78
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 24
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aced69f14d738e080800000000000000
+      internalID: -9158008458055328054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_79
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 26
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1797617ecfd269610800000000000000
+      internalID: 1627538879573031281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_80
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 33
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d64f06cf3716310800000000000000
+      internalID: 1396524887257148675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_81
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 32
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76828b52b4403fa90800000000000000
+      internalID: -7281471451726075801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_82
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 38
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b16e2144ca4f5f0800000000000000
+      internalID: -723764231724983501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_83
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 20
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d55760a0e8c3bf370800000000000000
+      internalID: 8357340114267305309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_84
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 557ba22d47bf520f0800000000000000
+      internalID: -1142230451307759787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_85
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 0
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875019706ac3a2090800000000000000
+      internalID: -8058561899436898952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_86
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 18
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c641dce6448d24390800000000000000
+      internalID: -7835462613242932116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_87
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 071cdf26914f05ef0800000000000000
+      internalID: -121328800066846352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_88
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 19
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f7662a1d8cf64ac0800000000000000
+      internalID: -3871129146719049736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_89
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 11
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d84217d68de8510800000000000000
+      internalID: 1553416886050655514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_90
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99aca1e4d1597e190800000000000000
+      internalID: -7933208265492870503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_91
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 20
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9464fdbe4f4699b10800000000000000
+      internalID: 1988731713552860745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_92
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 11
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 167094f9d47664fe0800000000000000
+      internalID: -1205162267192522911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_93
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 0
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c319a9dfbb627a4c0800000000000000
+      internalID: -4276406732309491396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_94
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10692fac3518b6550800000000000000
+      internalID: 6155155512619079169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_95
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfefd1820deb1bd60800000000000000
+      internalID: 7904308622247460604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_96
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5927dd945fb64e200800000000000000
+      internalID: 208410184016294549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_97
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e576dc78af9d76d30800000000000000
+      internalID: 4424744828958238558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_98
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a50f34fbfeb73da0800000000000000
+      internalID: -5965089192085092956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_99
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66da5bc923568fda0800000000000000
+      internalID: -5910863242871853722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_100
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 0
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caada5da23ce0fc10800000000000000
+      internalID: 2085426329873472172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caf4cc813df00f700800000000000000
+      internalID: 571974552004612012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_102
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09a769f47bd867c60800000000000000
+      internalID: 7815590021801867920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_103
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12410de6b47d83de0800000000000000
+      internalID: -1353094969043184607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_104
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8bbbc5656ee35d80800000000000000
+      internalID: -8262998772027769969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_105
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 9
+        height: 11
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f47fa4628cc1e890800000000000000
+      internalID: -7430433049777572622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_106
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13caff08f635ee540800000000000000
+      internalID: 5039056771444878385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_107
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2468817a6d331ca20800000000000000
+      internalID: 3080800617117550146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_108
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130ba91ef06f99df0800000000000000
+      internalID: -172836562607099855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_109
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5afbccc4339f770800000000000000
+      internalID: 8644997364660020676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_110
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bedc67c2a60b6ca10800000000000000
+      internalID: 1929423460433841643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_111
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f64f9b8632165a90800000000000000
+      internalID: -7325647718391527695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullets_112
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 97
+        width: 3
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0704e7969e4bb0b90800000000000000
+      internalID: -7274521858496642960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_0
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 93
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df171348c972792d0800000000000000
+      internalID: -3272103051075161603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_1
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 88
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176a5cc5250dafab0800000000000000
+      internalID: -4973433786314938767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_2
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 80
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390d20295c3701300800000000000000
+      internalID: 220803674136563859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 92
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1498efa64c95e7990800000000000000
+      internalID: -7386367638697506495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_4
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 99
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac809a87f4602940800000000000000
+      internalID: 5269322578367909024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_5
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 77
+        width: 4
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bae91c7391704260800000000000000
+      internalID: 7079783492482624177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_6
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 71
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63ea1ac712bbece90800000000000000
+      internalID: -7003454618015257034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 66
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea65edd2b5c46dab0800000000000000
+      internalID: -4983711983143594322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_8
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 57
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4027f5314657773c0800000000000000
+      internalID: -4361888641402834428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_9
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 58
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f51cb860f4d232e0800000000000000
+      internalID: -2147419943287908874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_10
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 44
+        width: 9
+        height: 11
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2923962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d515cbbe293af10800000000000000
+      internalID: 2279827377554021636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 47
+        width: 7
+        height: 9
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37622535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb470e7452316b10800000000000000
+      internalID: 1972913450238036978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_12
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 45
+        width: 9
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32826266}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19e0196bb70fcac30800000000000000
+      internalID: 4372133752404512401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_13
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 30
+        width: 7
+        height: 13
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538da3b3858d5e710800000000000000
+      internalID: 1722020306001516597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_14
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 32
+        width: 5
+        height: 11
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31139338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2392046df8f03d8f0800000000000000
+      internalID: -517052421768206030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_15
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 7
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ec8366aa0e6a8e0800000000000000
+      internalID: -1682410388312240601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_16
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 831ac7a59a1619060800000000000000
+      internalID: 6958450279259611448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_17
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acd44dcd36658dd0800000000000000
+      internalID: -2484467203802080090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_18
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17420f075f0c67e20800000000000000
+      internalID: 3348075533390849137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_19
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 45
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1280703a5c10abe60800000000000000
+      internalID: 7978691638195587105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AAPlayerBullets_20
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 24
+        width: 5
+        height: 7
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2885715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce80891293ab1aec0800000000000000
+      internalID: -3557357476106467092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AAPlayerBullets_0: -3272103051075161603
+      AAPlayerBullets_1: -4973433786314938767
+      AAPlayerBullets_10: 2279827377554021636
+      AAPlayerBullets_11: 1972913450238036978
+      AAPlayerBullets_12: 4372133752404512401
+      AAPlayerBullets_13: 1722020306001516597
+      AAPlayerBullets_14: -517052421768206030
+      AAPlayerBullets_15: -1682410388312240601
+      AAPlayerBullets_16: 6958450279259611448
+      AAPlayerBullets_17: -2484467203802080090
+      AAPlayerBullets_18: 3348075533390849137
+      AAPlayerBullets_19: 7978691638195587105
+      AAPlayerBullets_2: 220803674136563859
+      AAPlayerBullets_20: -3557357476106467092
+      AAPlayerBullets_3: -7386367638697506495
+      AAPlayerBullets_4: 5269322578367909024
+      AAPlayerBullets_5: 7079783492482624177
+      AAPlayerBullets_6: -7003454618015257034
+      AAPlayerBullets_7: -4983711983143594322
+      AAPlayerBullets_8: -4361888641402834428
+      AAPlayerBullets_9: -2147419943287908874
+      PlayerBullets_0: 1826435522382185477
+      PlayerBullets_1: -3510300615731403005
+      PlayerBullets_10: 6010871950872164128
+      PlayerBullets_100: 2085426329873472172
+      PlayerBullets_101: 571974552004612012
+      PlayerBullets_102: 7815590021801867920
+      PlayerBullets_103: -1353094969043184607
+      PlayerBullets_104: -8262998772027769969
+      PlayerBullets_105: -7430433049777572622
+      PlayerBullets_106: 5039056771444878385
+      PlayerBullets_107: 3080800617117550146
+      PlayerBullets_108: -172836562607099855
+      PlayerBullets_109: 8644997364660020676
+      PlayerBullets_11: -2995774086582949444
+      PlayerBullets_110: 1929423460433841643
+      PlayerBullets_111: -7325647718391527695
+      PlayerBullets_112: -7274521858496642960
+      PlayerBullets_12: 8293188371459095782
+      PlayerBullets_13: 1686476825304976061
+      PlayerBullets_14: 6804819354999865064
+      PlayerBullets_15: -8154041959616294076
+      PlayerBullets_16: -7179430612574729365
+      PlayerBullets_17: 2189804431629364962
+      PlayerBullets_18: -1767888415817056042
+      PlayerBullets_19: -5080930665037626637
+      PlayerBullets_2: 3363345518852339943
+      PlayerBullets_20: -2486558621168741503
+      PlayerBullets_21: -2247554775449858254
+      PlayerBullets_22: 620470172823412708
+      PlayerBullets_23: -5716888005892333214
+      PlayerBullets_24: 319291640182863871
+      PlayerBullets_25: 7868632440542371284
+      PlayerBullets_26: -4144223734739582692
+      PlayerBullets_27: 5270420570821549803
+      PlayerBullets_28: 3498932556638027582
+      PlayerBullets_29: -6779566479796805101
+      PlayerBullets_3: 5370770742446766670
+      PlayerBullets_30: 6913779304127118374
+      PlayerBullets_31: 8183695748963113868
+      PlayerBullets_32: -6167178027455379812
+      PlayerBullets_33: -7817160570585179408
+      PlayerBullets_34: 7408562092454530534
+      PlayerBullets_35: -7016535320670112604
+      PlayerBullets_36: -4184257748611940712
+      PlayerBullets_37: 7108665376503368371
+      PlayerBullets_38: -7986890154115562309
+      PlayerBullets_39: 1704938821152368465
+      PlayerBullets_4: -1671483015453375206
+      PlayerBullets_40: -7021636285711633972
+      PlayerBullets_41: 2382334766270553903
+      PlayerBullets_42: 7729725887105177850
+      PlayerBullets_43: -528170701810699240
+      PlayerBullets_44: 6039179679424442254
+      PlayerBullets_45: 6973268028503662328
+      PlayerBullets_46: -4836353995960356697
+      PlayerBullets_47: -7056456611624016965
+      PlayerBullets_48: 4280315647701391714
+      PlayerBullets_49: 465368010248421400
+      PlayerBullets_5: -5945476533142621309
+      PlayerBullets_50: 6853764827812559003
+      PlayerBullets_51: -2845557120398334266
+      PlayerBullets_52: -9173373305793755624
+      PlayerBullets_53: -833030494703990022
+      PlayerBullets_54: -6374804329175846580
+      PlayerBullets_55: 5159449367349762755
+      PlayerBullets_56: 2817000455228522909
+      PlayerBullets_57: -5264101285616303219
+      PlayerBullets_58: 7589926982368813320
+      PlayerBullets_59: -5320372226550610298
+      PlayerBullets_6: -3131782035735570187
+      PlayerBullets_60: 2342844986754249883
+      PlayerBullets_61: 3329509891835390933
+      PlayerBullets_62: -4807241662263093401
+      PlayerBullets_63: -6946234170242055150
+      PlayerBullets_64: -1789150367687122856
+      PlayerBullets_65: 8081391251466783212
+      PlayerBullets_66: 7600007735367537659
+      PlayerBullets_67: 3382441986246782357
+      PlayerBullets_68: 5466566212430925108
+      PlayerBullets_69: -1974563045889328323
+      PlayerBullets_7: 5758088807569485493
+      PlayerBullets_70: -2848530409385538678
+      PlayerBullets_71: 564198555695656770
+      PlayerBullets_72: -4178808081704344651
+      PlayerBullets_73: -3645056644868414674
+      PlayerBullets_74: 1406888568777770341
+      PlayerBullets_75: -2438988793599055897
+      PlayerBullets_76: 6571088390622486567
+      PlayerBullets_77: -4866290417346445778
+      PlayerBullets_78: -9158008458055328054
+      PlayerBullets_79: 1627538879573031281
+      PlayerBullets_8: 6159704369741753002
+      PlayerBullets_80: 1396524887257148675
+      PlayerBullets_81: -7281471451726075801
+      PlayerBullets_82: -723764231724983501
+      PlayerBullets_83: 8357340114267305309
+      PlayerBullets_84: -1142230451307759787
+      PlayerBullets_85: -8058561899436898952
+      PlayerBullets_86: -7835462613242932116
+      PlayerBullets_87: -121328800066846352
+      PlayerBullets_88: -3871129146719049736
+      PlayerBullets_89: 1553416886050655514
+      PlayerBullets_9: -303499761090423102
+      PlayerBullets_90: -7933208265492870503
+      PlayerBullets_91: 1988731713552860745
+      PlayerBullets_92: -1205162267192522911
+      PlayerBullets_93: -4276406732309491396
+      PlayerBullets_94: 6155155512619079169
+      PlayerBullets_95: 7904308622247460604
+      PlayerBullets_96: 208410184016294549
+      PlayerBullets_97: 4424744828958238558
+      PlayerBullets_98: -5965089192085092956
+      PlayerBullets_99: -5910863242871853722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
